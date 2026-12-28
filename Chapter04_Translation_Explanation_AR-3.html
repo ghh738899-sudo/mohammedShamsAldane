@@ -1,0 +1,638 @@
+<!doctype html>
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>الفصل الرابع: الاستطلاع التفصيلي — ترجمة وشرح</title>
+<style>
+:root{--ink:#192838;--muted:#596b7d;--accent:#176b87;--pale:#eef6f8;--line:#d7e1e8;--gold:#aa6a16}*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:var(--ink);font:18px/1.95 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}.wrap{max-width:1020px;margin:auto;padding:24px}.hero{background:linear-gradient(130deg,#12364c,#167d91);color:white;padding:34px;border-radius:18px}.hero h1{font-size:2rem;margin:0 0 8px}.hero p{margin:6px 0;color:#eaf6f8}.meta{font-size:.92rem}.notice{background:#fff8e9;border-right:4px solid #d89b35;padding:14px 18px;border-radius:8px;margin:20px 0}.toolbar{position:sticky;top:0;background:#f3f6f8ee;backdrop-filter:blur(8px);padding:10px 0;z-index:3;display:flex;gap:8px;flex-wrap:wrap}.toolbar input{flex:1;min-width:210px;padding:11px;border:1px solid var(--line);border-radius:8px;font:inherit}.toolbar button{padding:9px 14px;background:#fff;border:1px solid var(--line);border-radius:8px;font:inherit;cursor:pointer}.page{background:white;border:1px solid var(--line);border-radius:12px;margin:16px 0;padding:20px 24px;box-shadow:0 2px 7px #1d34400a}.page h2{font-size:1.35rem;margin:0 0 12px;color:var(--accent)}.tag{font-size:.8rem;color:var(--muted);margin-right:8px}.page p{margin:8px 0}.translation,.explain{font-size:1.04rem}.translation h3,.explain h3{font-size:1rem;margin:0 0 4px;color:#176b87}.number{display:inline-block;background:#e7f3f6;padding:2px 10px;border-radius:7px}.page ul{margin:6px 0;padding-right:24px}.english{direction:ltr;unicode-bidi:embed;display:inline-block;color:#273d51;font-weight:650}.term{background:var(--pale);padding:1px 5px;border-radius:4px}.explain{border-right:3px solid #8dbdcc;padding:7px 12px;margin-top:10px;color:#435565;background:#f8fbfc}.code{direction:ltr;text-align:left;unicode-bidi:embed;display:block;white-space:pre-wrap;background:#152331;color:#e2f0f5;padding:12px;border-radius:8px;overflow:auto;font:14px/1.6 ui-monospace,Consolas,monospace}.glossary{background:white;border:1px solid var(--line);border-radius:12px;padding:20px;margin:20px 0}.glossary table{width:100%;border-collapse:collapse}.glossary td,.glossary th{border-bottom:1px solid var(--line);padding:8px;text-align:right}.glossary th{background:var(--pale)}.small{font-size:.9rem;color:var(--muted)}footer{text-align:center;padding:28px;color:var(--muted)}@media print{body{background:white}.wrap{max-width:none;padding:0}.toolbar{display:none}.page,.hero,.glossary{break-inside:avoid;box-shadow:none}.page{margin:9px 0}.hero{background:#167d91!important;print-color-adjust:exact}}
+
+.original-text{border:1px solid #d7e1e8;background:#f6f9fb;border-radius:8px;padding:10px 14px;margin:12px 0}.original-text summary{cursor:pointer;color:#176b87;font-weight:700}.original-text pre{white-space:pre-wrap;text-align:left;font:14px/1.6 ui-monospace,Consolas,monospace;color:#263b4d}.footer-translation{font-size:.86rem;color:#687888;border-top:1px dashed #d7e1e8;padding-top:6px;margin-top:14px}
+
+.translation-lines{font-size:1.12rem;line-height:2.05}.translation-lines p{margin:3px 0;padding:3px 10px;border-right:3px solid #d6e8ec}.translation-lines .command-line{direction:ltr;text-align:left;unicode-bidi:plaintext;white-space:pre-wrap;background:#f1f5f7;color:#183244;border-right:0;border-radius:5px;font:14px/1.8 ui-monospace,Consolas,monospace;padding:8px 12px;margin:6px 0}.line-gap{height:8px}
+</style></head>
+<body><main class="wrap">
+<header class="hero"><h1>الفصل الرابع: Enumeration</h1><p>الترجمة العربية والشرح التفصيلي — صفحة بصفحة</p><p class="meta">المقرر: Ethical Hacking | إعداد الشرائح: Dr. Raed Saeed | عدد صفحات الملف: 68</p></header>
+<div class="notice">تظهر هنا الترجمة العربية الكاملة لكل شريحة وبالترتيب نفسه للعناوين والنقاط والأوامر في الملف الأصلي. افتح «النص الإنجليزي الأصلي» أسفل الترجمة للمقارنة سطرًا بسطر، ثم اقرأ الشرح المبسط بعده.</div>
+<div class="toolbar"><input id="search" placeholder="ابحث في الصفحات والمصطلحات…"/><button onclick="document.querySelectorAll('.page').forEach(x=&gt;x.open=true)">فتح الكل</button><button onclick="document.querySelectorAll('.page').forEach(x=&gt;x.open=false)">طيّ الكل</button><button onclick="window.print()">طباعة / حفظ PDF</button></div>
+<section id="pages">
+<article class="page" data-search="1 الغلاف الفصل الرابع: الاستطلاع التفصيلي (enumeration). المقرر: الاختراق الأخلاقي (ethical hacking). المحاضر: د. رائد سعيد. الغلاف يحدد موضوع الفصل. المقصود بـenumeration جمع تفاصيل أدق عن الأجهزة والخدمات بعد معرفة أولية بالهدف. "><h2><span class="number">الصفحة 1</span> — الغلاف</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاختراق الأخلاقي (Ethical Hacking)</p><p dir="auto">الفصل 04: الاستطلاع التفصيلي (Enumeration)</p><div class="line-gap"></div><p dir="auto">د. رائد سعيد</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Ethical Hacking
+Chapter 04: Enumeration
+
+     Dr. Raed Saeed</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الغلاف يحدد موضوع الفصل. المقصود بـEnumeration جمع تفاصيل أدق عن الأجهزة والخدمات بعد معرفة أولية بالهدف.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 1.</p></article>
+<article class="page" data-search="2 المحتويات • مفاهيم الاستطلاع التفصيلي. • تقنيات الاستطلاع التفصيلي. • التدابير المضادة للاستطلاع التفصيلي. تقسم الشرائح الموضوع إلى تعريف المرحلة، ثم الخدمات والأدوات المرتبطة بها، ثم وسائل الحد من كشف المعلومات. "><h2><span class="number">الصفحة 2</span> — المحتويات</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">المخطط</p><div class="line-gap"></div><p dir="auto">• مفاهيم الاستطلاع التفصيلي</p><p dir="auto">• تقنيات الاستطلاع التفصيلي</p><p dir="auto">• التدابير المضادة/وسائل الحماية للاستطلاع التفصيلي</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  2</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Outline
+• Enumeration Concepts
+• Enumeration Techniques
+• Enumeration Countermeasures
+
+
+
+
+                        Chapter 04: Enumeration   2</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تقسم الشرائح الموضوع إلى تعريف المرحلة، ثم الخدمات والأدوات المرتبطة بها، ثم وسائل الحد من كشف المعلومات.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 2.</p></article>
+<article class="page" data-search="3 منهجية الاختراق الأخلاقي تُظهر الشريحة مرحلة بصمة الهدف والاستطلاع (footprinting &amp; reconnaissance) ضمن منهجية الاختراق الأخلاقي. enumeration تأتي بعد جمع المعلومات الأولية عادةً، وتركز على التفاعل المباشر مع الخدمات للحصول على تفاصيل عملية. "><h2><span class="number">الصفحة 3</span> — منهجية الاختراق الأخلاقي</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">منهجية الاختراق الأخلاقي</p><div class="line-gap"></div><p dir="auto">بصمة الهدف والاستطلاع</p><div class="line-gap"></div><div class="line-gap"></div><div class="line-gap"></div><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي   3</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Ethical Hacking Methodology
+
+     Footprinting &amp;
+    Reconnaissance
+
+
+
+
+                      Chapter 04: Enumeration   3</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>Enumeration تأتي بعد جمع المعلومات الأولية عادةً، وتركز على التفاعل المباشر مع الخدمات للحصول على تفاصيل عملية.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 3.</p></article>
+<article class="page" data-search="4 فاصل: مفاهيم الاستطلاع عنوان القسم: مفاهيم الاستطلاع التفصيلي (enumeration concepts). شريحة انتقالية تمهّد لتعريف المصطلح وأهميته. "><h2><span class="number">الصفحة 4</span> — فاصل: مفاهيم الاستطلاع</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">مفاهيم الاستطلاع التفصيلي</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Concepts</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>شريحة انتقالية تمهّد لتعريف المصطلح وأهميته.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 4.</p></article>
+<article class="page" data-search="5 تعريف enumeration الاستطلاع التفصيلي هو عملية استخراج أسماء المستخدمين وأسماء الأجهزة وموارد الشبكة والمشاركات والخدمات من نظام أو شبكة. في هذه المرحلة ينشئ الفاحص اتصالات نشطة بالنظام ويرسل استعلامات محددة للحصول على معلومات إضافية عن الهدف. تُستخدم تقنياته غالبًا في بيئة الشبكة الداخلية (intranet). الاتصال النشط يعني أن الفاحص يتواصل مع خدمة فعلية، لا يكتفي بمعلومات منشورة للعامة. لذلك قد تسجّل الأنظمة هذه الاستعلامات. وجود المعلومات ضمن شبكة داخلية يجعل ضبط الوصول مهمًا. "><h2><span class="number">الصفحة 5</span> — تعريف Enumeration</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">مفاهيم الاستطلاع التفصيلي</p><div class="line-gap"></div><p dir="auto">• الاستطلاع التفصيلي هو عملية استخراج أسماء المستخدمين وأسماء الأجهزة وموارد الشبكة والمشاركات والخدمات من نظام أو شبكة.</p><p dir="auto">• في مرحلة الاستطلاع التفصيلي، ينشئ المهاجم اتصالات نشطة مع النظام ويرسل استعلامات موجّهة للحصول على مزيد من المعلومات عن الهدف.</p><p dir="auto">• تعمل تقنيات الاستطلاع التفصيلي عادةً في بيئة شبكة داخلية.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                  5</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Concepts
+• Enumeration is the process of extracting usernames, machine
+  names, network resources, shares, and services from a system or
+  network.
+• In the enumeration phase, an attacker creates active connections
+  with the system and sends directed queries to gain more
+  information about the target.
+• Enumeration techniques work usually in an intranet environment.
+
+
+
+
+                            Chapter 04: Enumeration                  5</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الاتصال النشط يعني أن الفاحص يتواصل مع خدمة فعلية، لا يكتفي بمعلومات منشورة للعامة. لذلك قد تسجّل الأنظمة هذه الاستعلامات. وجود المعلومات ضمن شبكة داخلية يجعل ضبط الوصول مهمًا.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 5.</p></article>
+<article class="page" data-search="6 لماذا تُجرى عملية الحصر؟ تساعد المعلومات المجموعة على تحديد نقاط الضعف في أمن النظام، وقد تُستخدم في استهدافه. كما قد تتيح تنفيذ محاولات على كلمات المرور بغرض الوصول غير المصرح به إلى موارد النظام المعلوماتي. توضح الشريحة أثر البيانات التفصيلية: أسماء الحسابات والخدمات تكشف ما ينبغي حمايته. في اختبار مصرح به، تُستخدم النتائج لتقييم التعرض وإصلاحه، لا للدخول غير المصرح. "><h2><span class="number">الصفحة 6</span> — لماذا تُجرى عملية الحصر؟</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">مفاهيم الاستطلاع التفصيلي</p><p dir="auto">• يستخدم المهاجم المعلومات التي جُمعت باستخدام الاستطلاع التفصيلي لتحديد الثغرات في أمن النظام، مما يساعده على استغلال النظام المستهدف.</p><p dir="auto">• بالإضافة إلى ذلك، يتيح الاستطلاع التفصيلي للمهاجم شن هجمات على كلمات المرور للحصول على وصول غير مصرّح به إلى موارد نظام المعلومات.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  6</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Concepts
+• The attacker uses the information collected using enumeration to
+  identify vulnerabilities in the system security, which help them
+  exploit the target system.
+• In addition, enumeration allows the attacker to perform password
+  attacks to gain unauthorized access to information system
+  resources.
+
+
+
+
+                            Chapter 04: Enumeration                  6</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>توضح الشريحة أثر البيانات التفصيلية: أسماء الحسابات والخدمات تكشف ما ينبغي حمايته. في اختبار مصرح به، تُستخدم النتائج لتقييم التعرض وإصلاحه، لا للدخول غير المصرح.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 6.</p></article>
+<article class="page" data-search="7 فاصل: تقنيات الاستطلاع عنوان القسم: تقنيات الاستطلاع التفصيلي (enumeration techniques). تبدأ هنا مراجعة البروتوكولات والخدمات التي قد تكشف معلومات عند إعدادها بصورة غير آمنة. "><h2><span class="number">الصفحة 7</span> — فاصل: تقنيات الاستطلاع</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">تقنيات الاستطلاع التفصيلي</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Techniques</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تبدأ هنا مراجعة البروتوكولات والخدمات التي قد تكشف معلومات عند إعدادها بصورة غير آمنة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 7.</p></article>
+<article class="page" data-search="8 خريطة التقنيات تشمل القائمة: netbios وsmb وsnmp وldap وntp وnfs وsmtp وdns وftp وخوادم الويب (web server). لكل خدمة غرض مشروع مختلف؛ الخطر ينشأ عندما تكشف بيانات أكثر مما يلزم أو تسمح بالوصول العام. "><h2><span class="number">الصفحة 8</span> — خريطة التقنيات</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">تقنيات الاستطلاع التفصيلي</p><div class="line-gap"></div><p dir="auto">NetBIOS        SMB                  SNMP          LDAP</p><p dir="auto">استطلاع تفصيلي   استطلاع تفصيلي          استطلاع تفصيلي   استطلاع تفصيلي</p><div class="line-gap"></div><div class="line-gap"></div><p dir="auto">NTP           NFS                  SMTP          DNS</p><p dir="auto">استطلاع تفصيلي   استطلاع تفصيلي          استطلاع تفصيلي   استطلاع تفصيلي</p><div class="line-gap"></div><div class="line-gap"></div><p dir="auto">FTP                خادم الويب</p><p dir="auto">استطلاع تفصيلي          استطلاع تفصيلي</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                  8</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Techniques
+   NetBIOS        SMB                  SNMP          LDAP
+ Enumeration   Enumeration          Enumeration   Enumeration
+
+
+    NTP           NFS                  SMTP          DNS
+ Enumeration   Enumeration          Enumeration   Enumeration
+
+
+                  FTP                Web Server
+               Enumeration          Enumeration
+
+                       Chapter 04: Enumeration                  8</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>لكل خدمة غرض مشروع مختلف؛ الخطر ينشأ عندما تكشف بيانات أكثر مما يلزم أو تسمح بالوصول العام.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 8.</p></article>
+<article class="page" data-search="9 فاصل: netbios عنوان القسم: استطلاع netbios (netbios enumeration). شريحة انتقالية إلى خدمة تسمية واتصال شائعة في شبكات windows. "><h2><span class="number">الصفحة 9</span> — فاصل: NetBIOS</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ NetBIOS (نظام الإدخال/الإخراج الأساسي للشبكة)</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NetBIOS Enumeration</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>شريحة انتقالية إلى خدمة تسمية واتصال شائعة في شبكات Windows.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 9.</p></article>
+<article class="page" data-search="10 ما هو netbios؟ netbios اختصار network basic input/output system، وهو خدمة شبكية تُستخدم في شبكات windows لحل الأسماء محليًا والتواصل. مثل dns، يربط عناوين ip بأسماء أسهل للبشر. لكنه يستخدم أسماء تصل إلى 16 محرفًا أبجديًا رقميًا، وبنيته مسطحة وأقل قابلية للتوسع من dns. الاسم يساعد المستخدم على تذكر الجهاز بدل عنوانه الرقمي. البنية المسطحة تعني أن نطاق الأسماء أقل تنظيمًا من نظام dns الهرمي. "><h2><span class="number">الصفحة 10</span> — ما هو NetBIOS؟</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع NetBIOS التفصيلي</p><p dir="auto">• NetBIOS (نظام الإدخال/الإخراج الأساسي للشبكة، Network Basic Input/Output System) خدمة شبكية تُستخدم في شبكات Windows لتحليل الأسماء محليًا والاتصال.</p><p dir="auto">• مثل DNS (نظام أسماء النطاقات)، يربط NetBIOS عناوين IP بأسماء يسهل على البشر التعامل معها.</p><p dir="auto">• بخلاف DNS، يستخدم NetBIOS أسماءً تتألف من 16 محرفًا أبجديًا رقميًا كحد أقصى، وله بنية مسطحة أقل قابلية للتوسع.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                 10</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NetBIOS Enumeration
+• NetBIOS (Network Basic Input/Output System) is a network
+  service that is used in Windows networks for local name
+  resolution and communication.
+• Like DNS, NetBIOS maps IP addresses to names that are easier
+  for humans to work with.
+• Unlike DNS, NetBIOS uses names up to 16 alphanumeric
+  characters only, and it has a flat and less scalable structure.
+
+
+
+
+                            Chapter 04: Enumeration                 10</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الاسم يساعد المستخدم على تذكر الجهاز بدل عنوانه الرقمي. البنية المسطحة تعني أن نطاق الأسماء أقل تنظيمًا من نظام DNS الهرمي.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 10.</p></article>
+<article class="page" data-search="11 معلومات ومنافذ netbios قد يكشف netbios اسم netbios واسم المستخدم واسم مجموعة العمل أو النطاق وعنوان mac. تستهدفه عمليات الحصر لأنه قد يكون مفعّلًا على أنظمة windows حتى عند عدم الحاجة إليه. المنافذ المذكورة: tcp/udp 137، وudp 138، وtcp 139. عنوان mac هو معرّف واجهة الشبكة. تذكّر أن معرفة المنفذ لا تعني وحدها وجود ثغرة؛ المهم ما الخدمة التي تستمع عليه وكيف ضُبطت. "><h2><span class="number">الصفحة 11</span> — معلومات ومنافذ NetBIOS</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع NetBIOS التفصيلي</p><p dir="auto">• يُنظر في NetBIOS أولًا عند إجراء الاستطلاع التفصيلي، لأنه يستخرج معلومات عن الشبكة المستهدفة، مثل اسم NetBIOS واسم المستخدم واسم مجموعة العمل/المجال وعنوان MAC.</p><p dir="auto">• يستهدف المهاجمون عادةً خدمة NetBIOS، لأنه من السهل استغلالها وتعمل على أنظمة Windows حتى عندما لا تكون قيد الاستخدام.</p><p dir="auto">• يستخدم NetBIOS:</p><p class="command-line" dir="ltr">• المنفذ 137 عبر TCP/UDP</p><p dir="auto">• المنفذ 138 عبر UDP</p><p dir="auto">• المنفذ 139 عبر TCP</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                   11</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NetBIOS Enumeration
+• NetBIOS is considered first for enumeration because it extracts
+  information about the target network, such as NetBIOS name,
+  username, workgroup/domain name, and MAC address.
+• Attackers usually target the NetBIOS service because it is easy to
+  exploit and run on Windows systems even when not in use.
+• NetBIOS uses:
+    • TCP/UDP port 137
+    • UDP port 138
+    • TCP port 139
+
+                             Chapter 04: Enumeration                   11</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>عنوان MAC هو معرّف واجهة الشبكة. تذكّر أن معرفة المنفذ لا تعني وحدها وجود ثغرة؛ المهم ما الخدمة التي تستمع عليه وكيف ضُبطت.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 11.</p></article>
+<article class="page" data-search="12 أداة netbios enumerator تذكر الشريحة أداة netbios enumerator، وتقول إنها تستطيع حصر أسماء netbios وأسماء المستخدمين والنطاقات وعناوين mac ضمن مدى محدد من عناوين ip. تعرض الشريحة وظيفة الأداة لا طريقة تجاوز الحماية. تُستخدم أدوات الحصر في جرد الشبكة المصرح بها والتحقق من أن المعلومات المعروضة محدودة. "><h2><span class="number">الصفحة 12</span> — أداة NetBIOS Enumerator</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ NetBIOS</p><p dir="auto">أداة الاستطلاع التفصيلي لـ NetBIOS (NetBIOS Enumerator)</p><p dir="auto">• NetBIOS Enumerator (nbtenum.sourceforge.net) هي أداة تُستخدم للاستطلاع التفصيلي لمعلومات مثل أسماء NetBIOS وأسماء المستخدمين وأسماء النطاقات وعناوين التحكم بالوصول إلى الوسائط (MAC)، ضمن نطاق محدد من عناوين IP.</p><div class="line-gap"></div><p dir="auto">الفصل ٠٤: الاستطلاع التفصيلي                 ١٢</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NetBIOS Enumeration
+NetBIOS Enumerator
+• NetBIOS Enumerator (nbtenum.sourceforge.net) is a tool that is
+  used to enumerate details such as NetBIOS names, usernames,
+  domain names, and media access control (MAC) addresses for a
+  given range of IP addresses.
+
+
+
+
+                           Chapter 04: Enumeration                 12</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تعرض الشريحة وظيفة الأداة لا طريقة تجاوز الحماية. تُستخدم أدوات الحصر في جرد الشبكة المصرح بها والتحقق من أن المعلومات المعروضة محدودة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 12.</p></article>
+<article class="page" data-search="13 لقطة شاشة لأداة netbios enumerator تحتوي الصفحة على عنوان الأداة وصورة توضيحية لواجهة البرنامج، دون نص إضافي قابل للاستخراج. الصورة مثال بصري على أداة الحصر المشار إليها في الصفحة السابقة؛ الفكرة التعليمية هي نوع المعلومات التي تعرضها الأداة. "><h2><span class="number">الصفحة 13</span> — لقطة شاشة لأداة NetBIOS Enumerator</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ NetBIOS</p><p dir="auto">أداة الاستطلاع التفصيلي لـ NetBIOS</p><p dir="auto">يحدد المهاجمون نطاقًا من عناوين IP للاستطلاع التفصيلي لمعلومات NetBIOS.</p><p dir="auto">الحصول على معلومات مثل أسماء NetBIOS، وأسماء المستخدمين، وأسماء النطاقات، وعناوين MAC.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي   13</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NetBIOS Enumeration
+NetBIOS Enumerator
+
+
+
+
+                     Chapter 04: Enumeration   13
+[Text inside image callouts]
+Attackers specify an IP range to enumerate NetBIOS information.
+Obtain information, such as NetBIOS names, usernames, domain names, and MAC addresses.</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الصورة مثال بصري على أداة الحصر المشار إليها في الصفحة السابقة؛ الفكرة التعليمية هي نوع المعلومات التي تعرضها الأداة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 13.</p></article>
+<article class="page" data-search="14 فحص netbios باستخدام nmap تذكر الشريحة أن سكربت nbstat في nmap يُستخدم لاسترجاع أسماء netbios وعناوين mac. الصيغة المعروضة: يوضح الخيار --script اختيار سكربت للفحص، و&lt;target-ip&gt; عنصر نائب لعنوان الهدف المصرح به. لا تشغّل الفحص على شبكات لا تملكها أو لا تملك إذنًا لاختبارها. nmap --script nbstat.nse &lt;target-ip&gt;"><h2><span class="number">الصفحة 14</span> — فحص NetBIOS باستخدام Nmap</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ NetBIOS</p><p class="command-line" dir="ltr">Nmap</p><p dir="auto">• يستخدم المهاجمون البرنامج النصي nbstat لاسترجاع أسماء NetBIOS وعناوين MAC (التحكم في الوصول إلى الوسائط) الخاصة بالهدف.</p><p class="command-line" dir="ltr">• الصيغة: nmap --script nbstat.nse &lt;target-ip&gt;</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي 14</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NetBIOS Enumeration
+Nmap
+• Attackers use nbstat script to retrieve the target’s NetBIOS names
+  and MAC addresses.
+• Syntax: nmap --script nbstat.nse &lt;target-ip&gt;
+
+
+
+
+                            Chapter 04: Enumeration                14</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>يوضح الخيار --script اختيار سكربت للفحص، و&lt;target-ip&gt; عنصر نائب لعنوان الهدف المصرح به. لا تشغّل الفحص على شبكات لا تملكها أو لا تملك إذنًا لاختبارها.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 14.</p></article>
+<article class="page" data-search="15 فاصل: smb عنوان القسم: استطلاع smb (smb enumeration). smb هو بروتوكول مشاركة ملفات وطابعات، وتتناول الصفحات التالية المشاركة والوصول المجهول. "><h2><span class="number">الصفحة 15</span> — فاصل: SMB</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ SMB (بروتوكول كتل رسائل الخادم)</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SMB Enumeration</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>SMB هو بروتوكول مشاركة ملفات وطابعات، وتتناول الصفحات التالية المشاركة والوصول المجهول.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 15.</p></article>
+<article class="page" data-search="16 ما هو smb؟ smb اختصار server message block، وهو بروتوكول لمشاركة الملفات والطابعات بين عقد الشبكة. يعمل أساسًا على المنفذ 445، وقد يستخدم 139 في بعض الحالات. يتوفر أصليًا في windows. أما linux فيحتاج إلى samba للتعامل مع smb وفق ما تذكره الشريحة. المشاركة تسهّل التعاون داخل الشبكة، لكن يجب حصرها بالمستخدمين والأجهزة اللازمة. samba تطبيق يوفر توافق smb على أنظمة متعددة. "><h2><span class="number">الصفحة 16</span> — ما هو SMB؟</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع SMB التفصيلي</p><p dir="auto">• يُعدّ Server Message Block (SMB)، أو بروتوكول كتل رسائل الخادم، بروتوكولًا لمشاركة الملفات عبر الشبكة، يُستخدم لتوفير وصول مشترك إلى الملفات والطابعات بين العُقد على الشبكة.</p><p dir="auto">• يعمل أساسًا على المنفذين 445 (و139 في بعض الحالات).</p><p dir="auto">• يتوفر أصلًا في Windows.</p><p dir="auto">• في Linux، تحتاج إلى تثبيت خادم Samba، لأن Linux لا يستخدم بروتوكول SMB أصلًا.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                 16</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SMB Enumeration
+• Server Message Block (SMB) is a network file sharing protocol
+  used for providing shared access to files and printers between
+  nodes on a network.
+• It operates primarily on ports 445 (and 139 in some cases).
+• It is natively available in windows.
+• In Linux, you need to install a samba server because Linux natively
+  does not use SMB protocol.
+
+
+
+                             Chapter 04: Enumeration                16</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>المشاركة تسهّل التعاون داخل الشبكة، لكن يجب حصرها بالمستخدمين والأجهزة اللازمة. Samba تطبيق يوفر توافق SMB على أنظمة متعددة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 16.</p></article>
+<article class="page" data-search="17 المصادقة والوصول إلى smb توجد عادةً مصادقة ولا تُتاح إلا موارد محددة للمشاركة. مع ذلك، قد يسمح الخادم بوصول مجهول. تذكر الشريحة nmap وأداة smbclient على linux لحصر مشاركات smb. الوصول المجهول يلغي التحقق من هوية المستخدم، وقد يكشف ملفات أو أسماء مشاركات. ينبغي مراجعته وتعطيله ما لم تكن هناك حاجة موثقة ومقيدة. "><h2><span class="number">الصفحة 17</span> — المصادقة والوصول إلى SMB</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع SMB التفصيلي (بروتوكول كتلة رسائل الخادم)</p><p dir="auto">• يُفعَّل التحقق من الهوية عادةً، ولا تُتاح للمشاركة سوى موارد معينة.</p><p dir="auto">• ومع ذلك، قد يسمح الخادم بالوصول المجهول.</p><p class="command-line" dir="ltr">• يمكن استخدام أدوات مثل nmap وsmbclient (أداة لنظام Linux) لإجراء الاستطلاع التفصيلي لـ SMB.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي 17</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SMB Enumeration
+• Authentication is usually in place, and only certain resources
+  made shareable.
+• However, it is possible the server allows anonymous access.
+• Tools like nmap and smbclient (Linux tool) can be used to
+  enumerate SMB.
+
+
+
+
+                             Chapter 04: Enumeration               17</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الوصول المجهول يلغي التحقق من هوية المستخدم، وقد يكشف ملفات أو أسماء مشاركات. ينبغي مراجعته وتعطيله ما لم تكن هناك حاجة موثقة ومقيدة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 17.</p></article>
+<article class="page" data-search="18 أوامر smb ومعاني الخيارات تعرض الشريحة صيغتين للاستعلام عن المشاركات: -n يعني الاتصال دون مصادقة، و-l يعرض قائمة المشاركات، و-p يحدد المنفذ. هذه الخيارات تشرح وظيفة الأمر؛ نفّذها فقط ضمن نطاق مصرح به. nmap -p 445,139 --script smb-enum-shares &lt;target-ip&gt;
+smbclient -n -l -p &lt;port-no&gt; &lt;target-ip&gt;"><h2><span class="number">الصفحة 18</span> — أوامر SMB ومعاني الخيارات</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ SMB</p><div class="line-gap"></div><p dir="auto">صيغة الاستخدام:</p><p class="command-line" dir="ltr">• nmap -p 445,139 --script smb-enum-shares &lt;target-ip&gt;</p><p class="command-line" dir="ltr">• smbclient -N -L -p &lt;port-no&gt; &lt;target-ip&gt;</p><p dir="auto">• -N: الاتصال دون مصادقة</p><p dir="auto">• -L: عرض المشاركات المتاحة على الهدف</p><p dir="auto">• -p: رقم المنفذ</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي       18</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SMB Enumeration
+Syntax:
+• nmap -p 445,139 --script smb-enum-shares &lt;target-ip&gt;
+• smbclient -N -L -p &lt;port-no&gt; &lt;target-ip&gt;
+   • -N: connect with no authentication
+   • -L: lists the shares available on the target
+   • -p: port number
+
+
+
+
+                           Chapter 04: Enumeration       18</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>-N يعني الاتصال دون مصادقة، و-L يعرض قائمة المشاركات، و-p يحدد المنفذ. هذه الخيارات تشرح وظيفة الأمر؛ نفّذها فقط ضمن نطاق مصرح به.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 18.</p></article>
+<article class="page" data-search="19 فاصل: snmp عنوان القسم: استطلاع snmp (snmp enumeration). snmp مخصص لإدارة أجهزة الشبكة ومراقبتها عن بعد. "><h2><span class="number">الصفحة 19</span> — فاصل: SNMP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لبروتوكول SNMP (بروتوكول إدارة الشبكة البسيط)</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SNMP Enumeration</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>SNMP مخصص لإدارة أجهزة الشبكة ومراقبتها عن بعد.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 19.</p></article>
+<article class="page" data-search="20 مكونات snmp snmp اختصار simple network management protocol، وهو بروتوكول يتيح لمسؤولي الشبكة إدارة الأجهزة عن بعد. يتكون من مدير (manager) ووكيل (agent). يُثبّت الوكيل في مكونات مثل الموجّهات والمحولات والخوادم والجدران النارية ونقاط الوصول اللاسلكية. ويعمل المدير على حاسوب منفصل لدى مسؤول الشبكة. الوكيل يجمع أو يطبق معلومات على الجهاز، والمدير يطلبها أو يرسل إعدادات الإدارة. ينبغي تقييد الاتصال بينهما بالأجهزة الموثوقة. "><h2><span class="number">الصفحة 20</span> — مكونات SNMP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ SNMP</p><p dir="auto">• بروتوكول إدارة الشبكة البسيط (Simple Network Management Protocol، SNMP) هو بروتوكول شبكات يتيح لمسؤولي الشبكة إدارة أجهزة الشبكة عن بُعد.</p><p dir="auto">• يتكوّن SNMP من مدير ووكيل.</p><p dir="auto">• يثبّت المورّدون الوكيل في معظم مكوّنات الشبكة، مثل أجهزة التوجيه والمحولات والخوادم والجدران النارية ونقاط الوصول اللاسلكية.</p><p dir="auto">• يثبّت مسؤول الشبكة المدير على حاسوب منفصل.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي               20</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SNMP Enumeration
+• Simple Network Management Protocol (SNMP) is a networking
+  protocol that allows network administrators to manage network
+  devices from a remote location.
+• SNMP consists of a manager and an agent.
+   • The agent is installed by vendors in most network components,
+     such as routers, switches, servers, firewalls, and wireless
+     access points.
+   • The manager is installed by network administrator on a
+     separate computer.
+
+
+                           Chapter 04: Enumeration               20</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الوكيل يجمع أو يطبق معلومات على الجهاز، والمدير يطلبها أو يرسل إعدادات الإدارة. ينبغي تقييد الاتصال بينهما بالأجهزة الموثوقة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 20.</p></article>
+<article class="page" data-search="21 سلاسل المجتمع في snmp تذكر الشريحة قيمتي وصول: سلسلة قراءة (read community string)، وقيمتها الافتراضية المذكورة public، تتيح مشاهدة الإعدادات؛ وسلسلة قراءة وكتابة (read/write community string)، وقيمتها الافتراضية private، تتيح تعديل الإعدادات عن بعد. ترك القيم الافتراضية قد يسمح بمشاهدة إعدادات الجهاز أو تغييرها. سلسلة المجتمع آلية قديمة في إصدارات snmp غير المشفرة. لا تُعامل القيم الافتراضية ككلمات مرور آمنة؛ الأفضل استخدام snmpv3 وضبط التحكم بالوصول. "><h2><span class="number">الصفحة 21</span> — سلاسل المجتمع في SNMP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ SNMP (بروتوكول إدارة الشبكة البسيط)</p><p dir="auto">• يحتفظ SNMP بكلمتي مرور للوصول إلى وكيل SNMP (عامل بروتوكول إدارة الشبكة البسيط) وتهيئته من مدير SNMP (مدير بروتوكول إدارة الشبكة البسيط):</p><p dir="auto">• سلسلة مجتمع القراءة: تكون ‘public’ افتراضيًا؛ وتتيح عرض تهيئة الجهاز/النظام</p><p dir="auto">• سلسلة مجتمع القراءة/الكتابة: تكون ‘private’ افتراضيًا؛ وتتيح تعديل التهيئة عن بُعد</p><p dir="auto">• عندما يترك المسؤولون سلاسل المجتمع على الإعداد الافتراضي، يمكن للمهاجمين استخدام سلاسل المجتمع الافتراضية هذه</p><p dir="auto">(كلمات المرور) لتغيير تهيئة الجهاز أو النظام أو عرضها.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                   21</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SNMP Enumeration
+• SNMP holds two passwords to access and configure the SNMP
+  agent from the SNMP manager:
+    • Read community string: It is ‘public’ by default; it allows for
+      the viewing of the device/system configuration
+    • Read/write community string: It is ‘private’ by default; it
+      allows remote editing of configuration
+• When administrators leave the community strings at the default
+  setting, attackers can use these default community strings
+  (passwords) for changing or viewing the configuration of the
+  device or system.
+
+                              Chapter 04: Enumeration                   21</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>سلسلة المجتمع آلية قديمة في إصدارات SNMP غير المشفرة. لا تُعامل القيم الافتراضية ككلمات مرور آمنة؛ الأفضل استخدام SNMPv3 وضبط التحكم بالوصول.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 21.</p></article>
+<article class="page" data-search="22 فحص snmp عبر nmap تذكر الشريحة سكربت snmp-processes لفحص snmp. الصيغة المعروضة: الخيار -su يطلب فحص udp، و-p 161 يحدد المنفذ الشائع لـsnmp. اسم السكربت يحدد نوع الفحص. استخدم ذلك في جرد مصرح به فقط. nmap -su -p 161 --script snmp-processes &lt;target-ip&gt;"><h2><span class="number">الصفحة 22</span> — فحص SNMP عبر Nmap</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ SNMP (بروتوكول إدارة الشبكات البسيطة)</p><p class="command-line" dir="ltr">Nmap</p><p dir="auto">• يستخدم المهاجمون البرنامج النصي snmp-processes للاستطلاع التفصيلي لـ SNMP.</p><p class="command-line" dir="ltr">• الصيغة: nmap -sU -p 161 --script snmp-processes &lt;target-ip&gt;</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  22</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SNMP Enumeration
+Nmap
+• Attackers use the snmp-processes script for SNMP enumeration.
+• Syntax: nmap -sU -p 161 --script snmp-processes &lt;target-ip&gt;
+
+
+
+
+                           Chapter 04: Enumeration                22</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الخيار -sU يطلب فحص UDP، و-p 161 يحدد المنفذ الشائع لـSNMP. اسم السكربت يحدد نوع الفحص. استخدم ذلك في جرد مصرح به فقط.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 22.</p></article>
+<article class="page" data-search="23 أداة snmp-check snmp-check أداة لحصر معلومات أجهزة snmp، وتعرض النتائج بصيغة أسهل للمستخدم، وفق وصف الشريحة. سهولة عرض النتائج لا تعني أن الجهاز مكشوف بالضرورة؛ يجب تقييم ما إذا كانت المعلومات اللازمة للإدارة مكشوفة لجهات غير مخولة. "><h2><span class="number">الصفحة 23</span> — أداة Snmp-check</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ SNMP</p><p dir="auto">Snmp-check</p><p dir="auto">• Snmp-check (nothink.org)</p><p dir="auto">أداة تتيح الاستطلاع التفصيلي لأجهزة SNMP</p><p dir="auto">وتعرض المخرجات بتنسيق</p><p dir="auto">سهل الاستخدام.</p><div class="line-gap"></div><div class="line-gap"></div><div class="line-gap"></div><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي   23</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SNMP Enumeration
+Snmp-check
+• Snmp-check (nothink.org)
+  is a tool that allows the
+  enumeration of SNMP
+  devices and places the
+  output in a user-friendly
+  format.
+
+
+
+
+                              Chapter 04: Enumeration   23</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>سهولة عرض النتائج لا تعني أن الجهاز مكشوف بالضرورة؛ يجب تقييم ما إذا كانت المعلومات اللازمة للإدارة مكشوفة لجهات غير مخولة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 23.</p></article>
+<article class="page" data-search="24 فاصل: ldap عنوان القسم: استطلاع ldap (ldap enumeration). ينتقل الفصل من إدارة الأجهزة إلى خدمات الدليل والحسابات. "><h2><span class="number">الصفحة 24</span> — فاصل: LDAP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ LDAP</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">LDAP Enumeration</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>ينتقل الفصل من إدارة الأجهزة إلى خدمات الدليل والحسابات.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 24.</p></article>
+<article class="page" data-search="25 ما هو ldap؟ ldap اختصار lightweight directory access protocol، وهو بروتوكول مفتوح ومتعدد المنصات لخدمات الدليل والمصادقة. يعمل على المنفذ 389 دون تشفير، أو 636 مع التشفير وفق الشريحة. يتيح للتطبيقات التواصل مع خوادم الدليل. تخزن خدمات الدليل حسابات المستخدمين وكلمات المرور وأجهزة الحاسوب وتشارك هذه المعلومات مع جهات الشبكة. من أمثلتها active directory وred hat directory service وopenldap وapache directory server. خدمة الدليل قاعدة منظمة لهويات المستخدمين والأجهزة والمجموعات. التشفير يحمي البيانات أثناء انتقالها، لكنه لا يغني عن المصادقة وضبط الصلاحيات. "><h2><span class="number">الصفحة 25</span> — ما هو LDAP؟</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي عبر LDAP (LDAP Enumeration)</p><div class="line-gap"></div><p dir="auto">• بروتوكول الوصول الخفيف إلى الدليل (Lightweight Directory Access Protocol, LDAP) هو بروتوكول مفتوح ومتعدد المنصات يُستخدم لمصادقة خدمات الدليل.</p><p dir="auto">• يعمل LDAP على المنفذ 389 (غير مشفّر) أو 636 (مشفّر).</p><p dir="auto">• يتيح LDAP للتطبيقات التواصل مع خوادم خدمات الدليل.</p><p dir="auto">• تخزّن خدمات الدليل المستخدمين وكلمات المرور وحسابات الحواسيب، وتشارك هذه المعلومات مع كيانات أخرى على الشبكة.</p><p dir="auto">• أمثلة على خدمات الدليل: Active Directory وRed Hat Directory Service وOpenLDAP وApache Directory Server.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  25</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">LDAP Enumeration
+• Lightweight Directory Access Protocol (LDAP) is an open and cross
+  platform protocol used for directory services authentication.
+• LDAP runs on port 389 (unencrypted) or 636 (encrypted).
+• LDAP enables applications to communicate with directory services
+  servers.
+• Directory services store the users, passwords, and computer
+  accounts, and share that information with other entities on the
+  network.
+• Examples of directory services: Active Directory, Red Hat Directory
+  Service, OpenLDAP, and Apache Directory Server.
+
+                              Chapter 04: Enumeration                   25</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>خدمة الدليل قاعدة منظمة لهويات المستخدمين والأجهزة والمجموعات. التشفير يحمي البيانات أثناء انتقالها، لكنه لا يغني عن المصادقة وضبط الصلاحيات.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 25.</p></article>
+<article class="page" data-search="26 active directory وkerberos active directory تطبيق من microsoft لخدمات الدليل، ويوفر المصادقة وإدارة المستخدمين والمجموعات وإدارة السياسات وغيرها. تذكر الشريحة أنه شائع الاستخدام ويدعم kerberos وldap. وتذكر أن kerberos ليس متعدد المنصات، وهو أحد أسباب تفعيل الشركات لـldap. ldap وkerberos بروتوكولان مختلفان يمكن أن يتكاملا في بيئات الدليل. لا يعني دعم active directory لـldap أن كل اتصال ldap مشفر تلقائيًا. "><h2><span class="number">الصفحة 26</span> — Active Directory وKerberos</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع LDAP (بروتوكول الوصول إلى الدليل الخفيف) التفصيلي</p><div class="line-gap"></div><p dir="auto">• Active Directory (الدليل النشط) هو تطبيق لخدمات الدليل من Microsoft، يوفّر أنواعًا متعددة من الوظائف، مثل المصادقة وإدارة المجموعات والمستخدمين وإدارة السياسات وغيرها.</p><p dir="auto">• Active Directory هو أكثر أنظمة خدمات الدليل شيوعًا اليوم.</p><p dir="auto">• يدعم Active Directory كلًا من Kerberos (كربروس) وLDAP.</p><p dir="auto">• Kerberos ليس عابرًا للمنصات، وهذا أحد أسباب تمكين الشركات لـLDAP.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  26</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">LDAP Enumeration
+• Active Directory is a directory services implementation by
+  Microsoft that provides all sorts of functionality like
+  authentication, group and user management, policy
+  administration and more.
+• Active Directory is the most common directory services system in
+  use today.
+• Active Directory supports both Kerberos and LDAP.
+• Kerberos are not cross platform, which is one of the reasons
+  companies enable LDAP.
+
+                            Chapter 04: Enumeration              26</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>LDAP وKerberos بروتوكولان مختلفان يمكن أن يتكاملا في بيئات الدليل. لا يعني دعم Active Directory لـLDAP أن كل اتصال LDAP مشفر تلقائيًا.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 26.</p></article>
+<article class="page" data-search="27 مخاطر الربط المجهول في ldap إذا ضُبط ldap بشكل غير سليم، فقد يسمح وضع الربط المجهول (anonymous bind) لجهة غير مصادق عليها باسترجاع معلومات النطاق، مثل قائمة المستخدمين والمجموعات وأجهزة الحاسوب. الحد من هذا الخطر يكون بتعطيل الاستعلام المجهول أو تقليل البيانات التي يمكنه قراءتها، واستخدام اتصال مشفر ومصادقة مناسبة. "><h2><span class="number">الصفحة 27</span> — مخاطر الربط المجهول في LDAP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع LDAP التفصيلي</p><p dir="auto">• إذا لم يُهيَّأ LDAP (بروتوكول الوصول إلى الدليل خفيف الوزن) على نحوٍ جيد، فإن وضع عمليات الربط المجهول يتيح للمهاجمين غير المصادق عليهم استرجاع معلومات من النطاق، مثل قائمة كاملة بالمستخدمين والمجموعات وأجهزة الكمبيوتر.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  27</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">LDAP Enumeration
+• If LDAP is not configured well, anonymous binds mode allow
+  unauthenticated attackers to retrieve information from the
+  domain, such as a complete listing of users, groups, and
+  computers.
+
+
+
+
+                           Chapter 04: Enumeration             27</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الحد من هذا الخطر يكون بتعطيل الاستعلام المجهول أو تقليل البيانات التي يمكنه قراءتها، واستخدام اتصال مشفر ومصادقة مناسبة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 27.</p></article>
+<article class="page" data-search='28 استعلام ldap باستخدام nmap تذكر الشريحة استخدام سكربتات ldap في nmap. الصيغة المعروضة: النمط ldap* يحدد مجموعة سكربتات مرتبطة بـldap. الخيار الواسع قد يجري عدة فحوص؛ حدد النطاق وصرّح به قبل الاختبار. nmap --script "ldap*" &lt;target-ip&gt;'><h2><span class="number">الصفحة 28</span> — استعلام LDAP باستخدام Nmap</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع LDAP التفصيلي (بروتوكول الوصول إلى الدليل الخفيف)</p><p class="command-line" dir="ltr">Nmap (إن ماب)</p><p dir="auto">• يستخدم المهاجمون البرامج النصية ldap للاستطلاع التفصيلي لـ LDAP.</p><p class="command-line" dir="ltr">• الصيغة: nmap --script "ldap*" &lt;target-ip&gt;</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  28</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">LDAP Enumeration
+Nmap
+• Attackers use the ldap scripts for LDAP enumeration.
+• Synatx: nmap --script "ldap*" &lt;target-ip&gt;
+
+
+
+
+                            Chapter 04: Enumeration      28</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>النمط ldap* يحدد مجموعة سكربتات مرتبطة بـLDAP. الخيار الواسع قد يجري عدة فحوص؛ حدد النطاق وصرّح به قبل الاختبار.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 28.</p></article>
+<article class="page" data-search="29 softerra ldap administrator softerra ldap administrator أداة لإدارة خوادم ldap. تذكر الشريحة إمكان استخدامها لاستعراض تفاصيل المستخدم مثل اسم المستخدم والبريد الإلكتروني والقسم. هذه التفاصيل بيانات شخصية وتنظيمية. ينبغي تقييد قراءتها وفق مبدأ أقل صلاحية وتسجيل الوصول إليها. "><h2><span class="number">الصفحة 29</span> — Softerra LDAP Administrator</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ LDAP (بروتوكول الوصول إلى الدليل الخفيف)</p><p dir="auto">Softerra LDAP Administrator</p><p dir="auto">• ‏Softerra LDAP Administrator (ldapadministrator.com) أداة لإدارة LDAP تعمل مع خوادم LDAP.</p><p dir="auto">• يستخدم المهاجمون الأداة لاستطلاع تفاصيل المستخدمين، مثل اسم المستخدم وعنوان البريد الإلكتروني والقسم.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  29</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">LDAP Enumeration
+Softerra LDAP Administrator
+• Softerra LDAP Administrator (ldapadministrator.com) is an LDAP
+  administration tool that works with LDAP servers.
+• Attackers use it to enumerate user details such as the username,
+  email address, and department.
+
+
+
+
+                            Chapter 04: Enumeration                  29</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>هذه التفاصيل بيانات شخصية وتنظيمية. ينبغي تقييد قراءتها وفق مبدأ أقل صلاحية وتسجيل الوصول إليها.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 29.</p></article>
+<article class="page" data-search="30 لقطة شاشة لأداة ldap administrator تحتوي الصفحة على اسم softerra ldap administrator وصورة لواجهة الأداة دون نص قابل للاستخراج. الصورة تمثل أداة إدارة الدليل المذكورة في الصفحة السابقة، وليست تعريفًا جديدًا ببروتوكول ldap. "><h2><span class="number">الصفحة 30</span> — لقطة شاشة لأداة LDAP Administrator</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي باستخدام بروتوكول LDAP (بروتوكول الوصول إلى الدليل الخفيف)</p><p dir="auto">Softerra LDAP Administrator</p><p dir="auto">تسميات الواجهة الظاهرة: البحث السريع؛ جزء النطاق؛ التقارير؛ Exchange؛ الإنتاج؛ الاختبار؛ القيمة؛ البريد؛ القسم؛ مُمكّن؛ معطّل.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  30</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">LDAP Enumeration
+Softerra LDAP Administrator
+
+
+
+
+                         Chapter 04: Enumeration   30
+[Visible interface labels in image]
+Softerra LDAP Administrator; Quick Search; Scope Pane; Reports; Exchange; Production; Testing; Value; mail; department; Enabled; Disabled.</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الصورة تمثل أداة إدارة الدليل المذكورة في الصفحة السابقة، وليست تعريفًا جديدًا ببروتوكول LDAP.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 30.</p></article>
+<article class="page" data-search="31 فاصل: ntp عنوان القسم: استطلاع ntp (ntp enumeration). تبدأ هنا خدمة مزامنة الوقت وما قد تكشفه من بيانات عن الأجهزة المتصلة. "><h2><span class="number">الصفحة 31</span> — فاصل: NTP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لبروتوكول NTP</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NTP Enumeration</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تبدأ هنا خدمة مزامنة الوقت وما قد تكشفه من بيانات عن الأجهزة المتصلة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 31.</p></article>
+<article class="page" data-search="32 ما هو ntp؟ ntp اختصار network time protocol، ويزامن ساعات الحواسيب المتصلة بالشبكة ويستخدم udp على المنفذ 123. تذكر الشريحة دقة تصل إلى 10 ميلي ثانية عبر الإنترنت العام، وإلى 200 ميكروثانية أو أفضل ضمن الشبكات المحلية. تزامن الوقت مهم لصحة السجلات والتحقق من الشهادات والتنسيق بين الأنظمة. الدقة الفعلية تعتمد على البيئة ومصدر الوقت. "><h2><span class="number">الصفحة 32</span> — ما هو NTP؟</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع NTP (بروتوكول وقت الشبكة) التفصيلي</p><p dir="auto">• صُمم بروتوكول وقت الشبكة (NTP) لمزامنة ساعات أجهزة الكمبيوتر المتصلة بالشبكة، ويستخدم منفذ بروتوكول مخطط بيانات المستخدم (UDP) رقم 123.</p><p dir="auto">• يمكن لـ NTP الحفاظ على دقة الوقت ضمن 10 مللي ثانية (0.01 ثانية) عبر الإنترنت العام.</p><p dir="auto">• يمكنه تحقيق دقة تبلغ 200 ميكروثانية (0.0002 ثانية) أو أفضل في الشبكات المحلية.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                         32</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NTP Enumeration
+• Network Time Protocol (NTP) is designed to synchronize the
+  clocks of networked computers, which uses UDP port 123.
+• NTP can maintain time to within 10 milliseconds (0.01 second)
+  over the public Internet.
+• It can achieve accuracies of 200 microseconds (0.0002 second)
+  or better in local area networks.
+
+
+
+
+                           Chapter 04: Enumeration                32</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تزامن الوقت مهم لصحة السجلات والتحقق من الشهادات والتنسيق بين الأنظمة. الدقة الفعلية تعتمد على البيئة ومصدر الوقت.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 32.</p></article>
+<article class="page" data-search="33 معلومات قد يكشفها ntp قد يغفل المسؤولون تأمين خادم ntp. وتذكر الشريحة أن الاستعلامات قد تكشف قائمة الأجهزة المتصلة وعناوين ip للعملاء وأسماء أنظمتهم وأنظمة التشغيل. تسريب قائمة الأجهزة يساعد على رسم خريطة الشبكة. قلل المعلومات التي يجيب عنها الخادم، ولا تعرضها إلا للمضيفين الموثوقين. "><h2><span class="number">الصفحة 33</span> — معلومات قد يكشفها NTP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لبروتوكول NTP</p><p dir="auto">• غالبًا ما يغفل المسؤولون عن خادم بروتوكول وقت الشبكة (Network Time Protocol, NTP) عند التفكير في الأمن.</p><p dir="auto">• لكن إذا أُرسلت إليه الاستعلامات بالشكل الصحيح، فيمكنه تزويد المهاجم بمعلومات قيّمة عن الشبكة.</p><p dir="auto">• يستعلم المهاجمون من خادم NTP لجمع معلومات قيّمة، مثل:</p><p dir="auto">• قائمة بالمضيفين المتصلين</p><p dir="auto">• عناوين IP للعملاء في الشبكة، وأسماء أنظمتهم، وأنظمة التشغيل لديهم</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                33</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NTP Enumeration
+• Administrators often overlook the Network Time Protocol (NTP)
+  server when considering security.
+• However, if queried properly, it can provide valuable network
+  information to an attacker.
+• Attackers query the NTP server to gather valuable information,
+  such as:
+    • list of connected hosts
+    • clients IP addresses in a network, their system names, and OSs
+
+
+                            Chapter 04: Enumeration                33</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تسريب قائمة الأجهزة يساعد على رسم خريطة الشبكة. قلل المعلومات التي يجيب عنها الخادم، ولا تعرضها إلا للمضيفين الموثوقين.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 33.</p></article>
+<article class="page" data-search='34 فحص ntp عبر nmap تذكر الشريحة سكربتات ntp في nmap. الصيغة المعروضة: الخيار -su يفحص udp، و-p 123 يحدد منفذ ntp. النمط ntp* يختار سكربتات مرتبطة بالخدمة. nmap -su -p 123 --script "ntp*" &lt;target-ip&gt;'><h2><span class="number">الصفحة 34</span> — فحص NTP عبر Nmap</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لبروتوكول وقت الشبكة (NTP)</p><div class="line-gap"></div><p class="command-line" dir="ltr">Nmap</p><div class="line-gap"></div><p dir="auto">• يستخدم المهاجمون سكربتات ntp للاستطلاع التفصيلي لبروتوكول NTP.</p><p class="command-line" dir="ltr">• الصيغة: nmap -sU -p 123 --script "ntp*" &lt;target-ip&gt;</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي    34</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NTP Enumeration
+Nmap
+• Attackers use the ntp scripts for NTP enumeration.
+• Synatx: nmap -sU -p 123 --script "ntp*" &lt;target-ip&gt;
+
+
+
+
+                             Chapter 04: Enumeration    34</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الخيار -sU يفحص UDP، و-p 123 يحدد منفذ NTP. النمط ntp* يختار سكربتات مرتبطة بالخدمة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 34.</p></article>
+<article class="page" data-search="35 فاصل: nfs عنوان القسم: استطلاع nfs (nfs enumeration). nfs خدمة مشاركة ملفات شبكية، وتعرض الشرائح التالية الأذونات والمجلدات المشتركة. "><h2><span class="number">الصفحة 35</span> — فاصل: NFS</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ NFS (نظام ملفات الشبكة)</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NFS Enumeration</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>NFS خدمة مشاركة ملفات شبكية، وتعرض الشرائح التالية الأذونات والمجلدات المشتركة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 35.</p></article>
+<article class="page" data-search="36 ما هو nfs؟ nfs اختصار network file system، ويُستخدم لإدارة الوصول إلى الملفات عن بعد. يتيح للمستخدم الوصول إلى الملفات وعرضها وتخزينها وتحديثها على جهاز بعيد كما لو كانت محلية. المنفذ الأساسي المذكور هو 2049. تحدد الصلاحيات ما إذا كان المستخدم يستطيع القراءة فقط أو القراءة والكتابة. تتوقف سلامة المشاركة على ضبط هوية المستخدمين والأجهزة ونطاق الملفات المسموح بها. "><h2><span class="number">الصفحة 36</span> — ما هو NFS؟</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع NFS التفصيلي</p><p dir="auto">• يُستخدم نظام ملفات الشبكة (Network File System - NFS) لإدارة الوصول إلى الملفات عن بُعد.</p><p dir="auto">• يتيح NFS للمستخدمين الوصول إلى الملفات وعرضها وتخزينها وتحديثها على جهاز بعيد بالطريقة نفسها التي تُستخدم للوصول إليها على النظام المحلي.</p><p dir="auto">• المنفذ 2049 هو المنفذ الأساسي لـ NFS.</p><p dir="auto">• وفقًا للصلاحيات الممنوحة للمستخدمين، يمكنهم إما قراءة البيانات فقط أو قراءتها وكتابتها معًا.</p><div class="line-gap"></div><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي 36</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NFS Enumeration
+• Network File System (NFS) is used for the management of remote
+  file access.
+• NFS enables users to access, view, store, and update files over a
+  remote machine in the same way they are accessed on the local
+  system.
+• Port 2049 is the primary port for NFS.
+• Depending on the privileges assigned to the users, they can either
+  only read or both read and write the data.
+
+
+                            Chapter 04: Enumeration                36</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تتوقف سلامة المشاركة على ضبط هوية المستخدمين والأجهزة ونطاق الملفات المسموح بها.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 36.</p></article>
+<article class="page" data-search="37 مخاطر إعداد nfs الخاطئ قد تسمح الإعدادات الخاطئة، مثل الإتاحة العامة، بالوصول إلى المجلدات المشتركة أو التلاعب بها. إذا أتيح للجميع حق الكتابة، فقد تُستبدل ملفات مهمة أو تُزرع محتويات ضارة. تذكر الشريحة nmap وshowmount لعرض المجلدات المتاحة للمشاركة. طبّق أقل صلاحية: امنح القراءة أو الكتابة فقط لمن يحتاجها، واحصر المشاركة في مضيفين موثوقين. اسم الأداة الصحيح هو showmount. "><h2><span class="number">الصفحة 37</span> — مخاطر إعداد NFS الخاطئ</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع NFS التفصيلي</p><p dir="auto">• يتيح سوء تهيئة NFS، مثل السماح بالوصول العام، للمهاجمين الوصول إلى المجلدات المشتركة أو التلاعب بها.</p><p dir="auto">• إذا كان مجلد NFS مهيّأً بأذونات كتابة للجميع، فيمكن استغلال ذلك للكتابة فوق الملفات المهمة أو زرع محتوى ضار.</p><p class="command-line" dir="ltr">• تُستخدم أداتا Nmap وshowamount لعرض المجلدات المتاحة للمشاركة على جهاز.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                 37</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NFS Enumeration
+• NFS misconfiguration (e.g., enabling public access) allow
+  attackers to access or manipulate shared folders.
+• If an NFS folder is configured with write permissions for everyone,
+  this can be exploited to overwrite critical files or implant malicious
+  content.
+• Nmap and showamount are used to show which folder is available
+  on a machine to share.
+
+
+
+
+                              Chapter 04: Enumeration                 37</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>طبّق أقل صلاحية: امنح القراءة أو الكتابة فقط لمن يحتاجها، واحصر المشاركة في مضيفين موثوقين. اسم الأداة الصحيح هو showmount.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 37.</p></article>
+<article class="page" data-search="38 أوامر عرض مشاركات nfs الصيغ المذكورة: nfs-ls سكربت لعرض محتوى مرتبط بمشاركة nfs، و-e في showmount يطلب عرض قائمة التصدير (المجلدات التي يعلنها الخادم). الاستخدام ضمن نطاق مصرح به فقط. nmap --script nfs-ls &lt;target-ip&gt;
+showmount -e &lt;target-ip&gt;"><h2><span class="number">الصفحة 38</span> — أوامر عرض مشاركات NFS</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع NFS (نظام ملفات الشبكة) التفصيلي</p><p dir="auto">صيغة الاستخدام:</p><p class="command-line" dir="ltr">• nmap --script nfs-ls &lt;target-ip&gt;</p><p class="command-line" dir="ltr">• showmount -e &lt;target-ip&gt;</p><p dir="auto">• e: عرض قائمة جميع المجلدات</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي   38</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">NFS Enumeration
+Syntax:
+• nmap --script nfs-ls &lt;target-ip&gt;
+• showmount -e &lt;target-ip&gt;
+   • e: display the list of all directories
+
+
+
+
+                                Chapter 04: Enumeration   38</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>nfs-ls سكربت لعرض محتوى مرتبط بمشاركة NFS، و-e في showmount يطلب عرض قائمة التصدير (المجلدات التي يعلنها الخادم). الاستخدام ضمن نطاق مصرح به فقط.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 38.</p></article>
+<article class="page" data-search="39 فاصل: smtp عنوان القسم: استطلاع smtp (smtp enumeration). smtp هو بروتوكول إرسال البريد الإلكتروني، وقد تكشف إعداداته حسابات أو تسمح بترحيل غير مقيد. "><h2><span class="number">الصفحة 39</span> — فاصل: SMTP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ SMTP</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SMTP Enumeration</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>SMTP هو بروتوكول إرسال البريد الإلكتروني، وقد تكشف إعداداته حسابات أو تسمح بترحيل غير مقيد.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 39.</p></article>
+<article class="page" data-search="40 ما هو smtp؟ smtp اختصار simple mail transfer protocol، وهو بروتوكول tcp/ip لإرسال البريد الإلكتروني. غالبًا ما يعمل مع pop3 أو imap لحفظ الرسائل في صندوق الخادم وتنزيلها. يستخدم المستخدم عادة برنامجًا يرسل عبر smtp ويستقبل عبر pop3 أو imap. smtp للإرسال. أما pop3 وimap فهما بروتوكولا وصول إلى البريد الوارد، مع اختلاف طريقة إدارة الرسائل ومزامنتها. "><h2><span class="number">الصفحة 40</span> — ما هو SMTP؟</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ SMTP</p><p dir="auto">• يُعدّ SMTP (بروتوكول نقل البريد البسيط) بروتوكولًا من مجموعة بروتوكولات TCP/IP (بروتوكول التحكم بالنقل/بروتوكول الإنترنت)، ويُستخدم لإرسال البريد الإلكتروني.</p><p dir="auto">• يُستخدم عادةً مع أحد بروتوكولين آخرين، هما POP3 (بروتوكول مكتب البريد الإصدار الثالث) أو IMAP (بروتوكول الوصول إلى رسائل الإنترنت)، لتمكين المستخدم من حفظ الرسائل في صندوق بريد على الخادم وتنزيلها منه دوريًا.</p><p dir="auto">• بعبارة أخرى، يستخدم المستخدمون عادةً برنامجًا يستخدم SMTP لإرسال البريد الإلكتروني، وPOP3 أو IMAP لتلقي البريد الإلكتروني.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                40</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SMTP Enumeration
+• SMTP (Simple Mail Transfer Protocol) is a TCP/IP protocol used in
+  sending e-mail.
+• It is usually used with one of two other protocols, POP3 or IMAP to
+  let the user save messages in a server mailbox and download
+  them periodically from the server.
+• In other words, users typically use a program that uses SMTP for
+  sending e-mail and either POP3 or IMAP for receiving e-mail.
+
+
+
+
+                             Chapter 04: Enumeration                40</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>SMTP للإرسال. أما POP3 وIMAP فهما بروتوكولا وصول إلى البريد الوارد، مع اختلاف طريقة إدارة الرسائل ومزامنتها.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 40.</p></article>
+<article class="page" data-search="41 الترحيل المفتوح في smtp تضبط خوادم smtp عادةً من يستطيع الاتصال وإرسال البريد عبرها، وهذا يسمى قيود الترحيل (relay restrictions). إذا لم تُفرض القيود، يصبح الخادم مرحلًا مفتوحًا (open relay) يمكن لأي شخص استخدامه لإرسال الرسائل. توصي الشريحة بتعطيل الترحيل المفتوح. قد يُستغل المرحل المفتوح لإرسال رسائل مزعجة أو احتيالية، ويضر بسمعة نطاق المؤسسة. يجب قصر الترحيل على المستخدمين والمصادر المخولة. "><h2><span class="number">الصفحة 41</span> — الترحيل المفتوح في SMTP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ SMTP (بروتوكول نقل البريد البسيط)</p><p dir="auto">• عادةً ما تتضمن خوادم SMTP إعدادات تحدد من يمكنه الاتصال بها وإرسال البريد الإلكتروني من خلالها (ويُعرف ذلك باسم قيود الترحيل).</p><p dir="auto">• إذا لم تُطبَّق هذه القيود على النحو الصحيح، يصبح الخادم مرحّلًا مفتوحًا، ما يعني أن بإمكان أي شخص الاتصال بالخادم وإرسال رسائل البريد الإلكتروني من خلاله.</p><p dir="auto">• يُوصى بتعطيل ميزة الترحيل المفتوح.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي 41</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SMTP Enumeration
+• SMTP servers typically have settings that limit who can connect
+  and send email through them (this is known as relay restrictions).
+• If these restrictions are not properly enforced, the server becomes
+  an open relay, meaning anyone can connect and send emails
+  through the server.
+• It is recommended to disable the open relay feature.
+
+
+
+
+                             Chapter 04: Enumeration                41</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>قد يُستغل المرحل المفتوح لإرسال رسائل مزعجة أو احتيالية، ويضر بسمعة نطاق المؤسسة. يجب قصر الترحيل على المستخدمين والمصادر المخولة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 41.</p></article>
+<article class="page" data-search="42 الأمران vrfy وexpn vrfy (verify، تحقق): يطلب من خادم smtp التحقق من صلاحية اسم مستخدم، وقد يعيد معلومات عنه إذا كان موجودًا. expn (expand، توسيع): يطلب توسيع اسم قائمة بريدية أو مجموعة وإظهار العناوين التي تضمها. توصي الشريحة بتعطيل الأمرين أو فرض تحديد معدل الطلبات. الردود التفصيلية قد تسهل تعداد الحسابات. يمكن للخادم تقليل المعلومات المعادة وتسجيل المحاولات المتكررة. "><h2><span class="number">الصفحة 42</span> — الأمران VRFY وEXPN</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي عبر SMTP (بروتوكول نقل البريد البسيط)</p><p dir="auto">• ‏VRFY (Verify، التحقق): يطلب هذا الأمر من خادم SMTP التحقق مما إذا كان اسم مستخدم محدد صالحًا. إذا كان المستخدم موجودًا، فعادةً ما يرد الخادم بمعلومات عنه.</p><p dir="auto">• ‏EXPN (Expand، التوسيع): يطلب هذا الأمر من خادم SMTP توسيع قائمة بريدية أو اسم مجموعة. إذا كانت القائمة أو المجموعة موجودة، يرد الخادم بعناوين البريد الإلكتروني التي تتضمنها.</p><p dir="auto">• يُوصى بالحد من الاستطلاع التفصيلي عبر SMTP بتعطيل الأمرين VRFY وEXPN أو بتطبيق تحديد معدل الطلبات.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  42</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SMTP Enumeration
+• VRFY (Verify): This command asks the SMTP server to verify if a
+  given username is valid. If the user exists, the server typically
+  responds with information about the user.
+• EXPN (Expand): This command asks the SMTP server to expand a
+  mailing list or group name. If the list or group exists, the server
+  responds with the list of email addresses it contains.
+• It is recommended to mitigate SMTP enumeration by disabling
+  VRFY and EXPN or by implementing rate limiting.
+
+
+
+                             Chapter 04: Enumeration                42</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الردود التفصيلية قد تسهل تعداد الحسابات. يمكن للخادم تقليل المعلومات المعادة وتسجيل المحاولات المتكررة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 42.</p></article>
+<article class="page" data-search="43 فحص smtp عبر nmap تذكر الشريحة استخدام nmap لجمع قائمة بعناوين بريد صالحة، وتعرض الصيغة: تحدد المنافذ 25 و465 و587 منافذ smtp الشائعة بأنماط اتصال مختلفة. اسم السكربت يشير إلى تعداد المستخدمين. هذا فحص حساس؛ لا يُنفّذ إلا بتفويض واضح. nmap -p 25,465,587 --script smtp-enum-users.nse &lt;target-ip&gt;"><h2><span class="number">الصفحة 43</span> — فحص SMTP عبر Nmap</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ SMTP (بروتوكول نقل البريد البسيط)</p><div class="line-gap"></div><p class="command-line" dir="ltr">• يمكن تنفيذ الاستطلاع التفصيلي لـ SMTP باستخدام Nmap (أداة فحص الشبكات) لجمع قائمة بعناوين البريد الإلكتروني الصالحة من خادم SMTP.</p><p class="command-line" dir="ltr">• الصيغة: nmap -p 25,465,587 --script smtp-enum-users.nse</p><p dir="auto">&lt;target-ip&gt;</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي               43</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">SMTP Enumeration
+• SMTP enumeration can be implemented using Nmap to collect a
+  list of valid email addresses from a SMTP server.
+• Syntax: nmap -p 25,465,587 --script smtp-enum-users.nse
+  &lt;target-ip&gt;
+
+
+
+
+                          Chapter 04: Enumeration               43</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تحدد المنافذ 25 و465 و587 منافذ SMTP الشائعة بأنماط اتصال مختلفة. اسم السكربت يشير إلى تعداد المستخدمين. هذا فحص حساس؛ لا يُنفّذ إلا بتفويض واضح.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 43.</p></article>
+<article class="page" data-search="44 فاصل: dns عنوان القسم: استطلاع dns (dns enumeration). تتناول الصفحات التالية سجلات النطاق ونقل المنطقة بين خوادم dns. "><h2><span class="number">الصفحة 44</span> — فاصل: DNS</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لنظام أسماء النطاقات (DNS)</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">DNS Enumeration</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تتناول الصفحات التالية سجلات النطاق ونقل المنطقة بين خوادم DNS.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 44.</p></article>
+<article class="page" data-search="45 ما هو dns ونقل المنطقة؟ dns اختصار domain name system، وهو نظام تسمية هرمي يحول أسماء نطاقات الإنترنت إلى عناوين ip عبر المنفذ 53 باستخدام tcp أو udp. نقل منطقة dns هو نسخ ملف منطقة dns من الخادم الأساسي إلى خادم ثانوي. يستخدم الخادم الثانوي للتكرار والاعتمادية، وينقل الخادم الأساسي التغييرات إليه. ملف المنطقة يضم سجلات أسماء النطاقات ومعلوماتها. نقل المنطقة وظيفة إدارية مشروعة، ويجب السماح بها فقط للخوادم الثانوية المصرح بها. "><h2><span class="number">الصفحة 45</span> — ما هو DNS ونقل المنطقة؟</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع DNS التفصيلي</p><div class="line-gap"></div><p class="command-line" dir="ltr">• نظام أسماء النطاقات (DNS) هو نظام تسمية هرمي يترجم أسماء نطاقات الإنترنت إلى عناوين IP باستخدام المنفذ 53 عبر TCP/UDP.</p><p dir="auto">• نقل منطقة DNS هو عملية نقل نسخة من ملف منطقة DNS من خادم DNS أساسي إلى خادم DNS ثانوي.</p><p dir="auto">• تُستخدم خوادم DNS الثانوية للتكرار الاحتياطي، وتحتفظ بجميع المعلومات المخزنة على الخادم الأساسي.</p><p dir="auto">• يستخدم خادم DNS الأساسي نقل المنطقة لتوزيع التغييرات التي أُجريت على الخادم الرئيسي على الخادم أو الخوادم الثانوية.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي 45</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">DNS Enumeration
+• Domain name system (DNS) is a hierarchical naming system
+  which translates internet domain names into IP addresses using
+  TCP/UDP port 53.
+• DNS zone transfer is the process of transferring a copy of the DNS
+  zone file from the primary DNS server to a secondary DNS server.
+• Secondary DNS servers are used for redundancy, which hold all
+  the information stored in the primary server.
+• The primary DNS server uses zone transfer to distribute changes
+  made to the main server to the secondary server(s).
+
+                            Chapter 04: Enumeration                45</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>ملف المنطقة يضم سجلات أسماء النطاقات ومعلوماتها. نقل المنطقة وظيفة إدارية مشروعة، ويجب السماح بها فقط للخوادم الثانوية المصرح بها.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 45.</p></article>
+<article class="page" data-search="46 مخاطر نقل منطقة dns غير المقيد قد يحاول المهاجمون نقل منطقة dns للوصول إلى سجلات المؤسسة. إذا سمح الخادم بذلك دون تقييد، فقد يحصلون على أسماء خوادم dns وأسماء المضيفين والأجهزة وعناوين ip داخل النطاق. هذه المعلومات تساعد في رسم بنية النطاق. قصر axfr على خوادم النسخ الثانوية المعروفة يقلل انكشاف السجلات. "><h2><span class="number">الصفحة 46</span> — مخاطر نقل منطقة DNS غير المقيد</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لنظام أسماء النطاقات (DNS)</p><p dir="auto">• يُجري المهاجمون نقل المنطقة (zone transfer) في DNS للوصول إلى سجلات المؤسسة المستهدفة.</p><p dir="auto">• إذا كان خادم DNS الخاص بالمؤسسة المستهدفة يسمح بنقل المناطق، فيمكن للمهاجمين إجراء نقل المنطقة للحصول على أسماء خوادم DNS، وأسماء المضيفين، وأسماء الأجهزة، وعناوين IP المخصّصة ضمن نطاق مستهدف.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي　　　　　　　　　46</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">DNS Enumeration
+• Attackers perform DNS zone transfer to access records of the
+  target organization.
+• If the DNS server of the target organization allows zone transfers,
+  then attackers can perform DNS zone transfer to obtain DNS
+  server names, hostnames, machine names, and IP addresses
+  assigned within a target domain.
+
+
+
+
+                             Chapter 04: Enumeration                    46</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>هذه المعلومات تساعد في رسم بنية النطاق. قصر AXFR على خوادم النسخ الثانوية المعروفة يقلل انكشاف السجلات.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 46.</p></article>
+<article class="page" data-search="47 أمثلة صياغة فحص نقل المنطقة تذكر الشريحة nmap أو أمر dig في linux لفحص نقل المنطقة. الصيغ المعروضة: axfr هو نوع طلب نقل كامل للمنطقة. الرمز @ يحدد خادم dns المستهدف. لا تختبر نطاقًا لا تملكه أو لا تملك إذنًا صريحًا لفحصه. nmap --script dns-zone-transfer.nse &lt;target-ip&gt;
+dig axfr @&lt;target-ip&gt;"><h2><span class="number">الصفحة 47</span> — أمثلة صياغة فحص نقل المنطقة</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لنظام أسماء النطاقات (DNS)</p><p class="command-line" dir="ltr">• يمكن للمهاجمين إجراء نقل منطقة DNS باستخدام Nmap أو dig (أمر في Linux).</p><p class="command-line" dir="ltr">• الصيغة: nmap --script dns-zone-transfer.nse &lt;target-ip&gt;</p><p class="command-line" dir="ltr">• الصيغة: dig axfr @&lt;target-ip&gt;</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي 47</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">DNS Enumeration
+• Attackers can perform DNS zone transfer using Nmap or dig (Linux
+  command).
+• Syntax: nmap --script dns-zone-transfer.nse &lt;target-ip&gt;
+• Syntax: dig axfr @&lt;target-ip&gt;
+
+
+
+
+                           Chapter 04: Enumeration               47</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>AXFR هو نوع طلب نقل كامل للمنطقة. الرمز @ يحدد خادم DNS المستهدف. لا تختبر نطاقًا لا تملكه أو لا تملك إذنًا صريحًا لفحصه.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 47.</p></article>
+<article class="page" data-search="48 فاصل: ftp عنوان القسم: استطلاع ftp (ftp enumeration). ftp خدمة لنقل الملفات، وقد تكشف اللافتات أو الإتاحة المجهولة إعدادات وملفات. "><h2><span class="number">الصفحة 48</span> — فاصل: FTP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ FTP</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">FTP Enumeration</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>FTP خدمة لنقل الملفات، وقد تكشف اللافتات أو الإتاحة المجهولة إعدادات وملفات.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 48.</p></article>
+<article class="page" data-search="49 هدف استطلاع ftp استطلاع خادم ftp يعني جمع معلومات عن إعداده والملفات أو المجلدات المكشوفة وحسابات المستخدمين والتفاصيل المفيدة الأخرى. المراجعة الدفاعية تتحقق من تعطيل الحساب المجهول عند عدم الحاجة، وتقييد الحسابات إلى مجلداتها المطلوبة. "><h2><span class="number">الصفحة 49</span> — هدف استطلاع FTP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ FTP</p><p dir="auto">• جمع المعلومات عن خادم FTP (بروتوكول نقل الملفات).</p><p dir="auto">• الهدف هو تحديد إعدادات الخادم، والملفات أو المجلدات المكشوفة، وحسابات المستخدمين، وغيرها من التفاصيل المفيدة.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي 49</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">FTP Enumeration
+• Gathering information about an FTP (File Transfer Protocol) server.
+• The goal is to identify the server’s configuration, exposed files or
+  directories, user accounts, and other useful details.
+
+
+
+
+                             Chapter 04: Enumeration                 49</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>المراجعة الدفاعية تتحقق من تعطيل الحساب المجهول عند عدم الحاجة، وتقييد الحسابات إلى مجلداتها المطلوبة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 49.</p></article>
+<article class="page" data-search="50 لافتات ftp والوصول المجهول قد ترسل خوادم ftp لافتة تعريف عند الاتصال تكشف البرنامج وإصداره. قد يساعد ذلك على ربط الإصدار بثغرات معروفة. بعض الخوادم تسمح بالدخول المجهول بلا بيانات اعتماد، وقد تُستعرض الملفات والمجلدات المتاحة عبره. إخفاء الإصدار يقلل الإفصاح لكنه ليس بديلًا عن تحديث البرنامج. الأهم إلغاء الوصول المجهول أو حصره في محتوى عام للقراءة فقط عند الحاجة. "><h2><span class="number">الصفحة 50</span> — لافتات FTP والوصول المجهول</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع FTP التفصيلي</p><p dir="auto">• غالبًا ما ترسل خوادم FTP معلومات تعريفية عند الاتصال، وقد تكشف هذه المعلومات تفاصيل عن البرنامج وإصداره (مما يساعد المهاجمين على تحديد ما إذا كانت هناك ثغرات معروفة في برنامج FTP المحدد).</p><p dir="auto">• تسمح بعض خوادم FTP بالوصول المجهول، أي إن المستخدمين يستطيعون تسجيل الدخول دون بيانات اعتماد.</p><p dir="auto">• قد يحاول المهاجم استطلاع المجلدات والملفات التي يمكن الوصول إليها عبر FTP المجهول.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي 50</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">FTP Enumeration
+• FTP servers often send banner information upon connection,
+  which can reveal details about the software and its version (help
+  attackers determine whether there are known vulnerabilities in
+  that specific FTP software).
+• Some FTP servers allow anonymous access, meaning users can
+  log in without credentials.
+• An attacker might try to enumerate which directories and files are
+  accessible via anonymous FTP.
+
+
+
+                             Chapter 04: Enumeration                   50</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>إخفاء الإصدار يقلل الإفصاح لكنه ليس بديلًا عن تحديث البرنامج. الأهم إلغاء الوصول المجهول أو حصره في محتوى عام للقراءة فقط عند الحاجة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 50.</p></article>
+<article class="page" data-search="51 فحص ftp عبر nmap تعرض الشريحة الصيغة التالية لفحص خدمة ftp: -sv يفعّل اكتشاف إصدار الخدمة، و-sc يشغّل مجموعة السكربتات الافتراضية، و-p21 يحدد المنفذ 21. هذه الخيارات قد تنتج اتصالات ملحوظة في السجلات. nmap -sv -sc -p21 &lt;target-ip&gt;"><h2><span class="number">الصفحة 51</span> — فحص FTP عبر Nmap</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لـ FTP (بروتوكول نقل الملفات)</p><p class="command-line" dir="ltr">• يمكن للمهاجمين إجراء الاستطلاع التفصيلي لـ FTP باستخدام Nmap (أداة تعيين الشبكات).</p><p class="command-line" dir="ltr">• الصيغة: nmap -sV -sC -p21 &lt;target-ip&gt;</p><p dir="auto">• -sV: تفعيل اكتشاف الإصدار</p><p dir="auto">• -sC: تشغيل فحص البرامج النصية الافتراضية</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي     51</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">FTP Enumeration
+• Attackers can perform FTP enumeration using Nmap.
+• Syntax: nmap -sV -sC -p21 &lt;target-ip&gt;
+   • -sV: enable version detection
+   • -sC: run the default script scan
+
+
+
+
+                          Chapter 04: Enumeration     51</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>-sV يفعّل اكتشاف إصدار الخدمة، و-sC يشغّل مجموعة السكربتات الافتراضية، و-p21 يحدد المنفذ 21. هذه الخيارات قد تنتج اتصالات ملحوظة في السجلات.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 51.</p></article>
+<article class="page" data-search="52 فاصل: خادم الويب عنوان القسم: استطلاع خادم الويب (web server enumeration). يركز القسم على اكتشاف المسارات والملفات الشائعة التي قد تكون مكشوفة في تطبيقات الويب. "><h2><span class="number">الصفحة 52</span> — فاصل: خادم الويب</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لخادم الويب</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Web Server Enumeration</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>يركز القسم على اكتشاف المسارات والملفات الشائعة التي قد تكون مكشوفة في تطبيقات الويب.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 52.</p></article>
+<article class="page" data-search="53 تخمين مسارات الويب تصف الشريحة تجربة مسارات المجلدات والملفات في تطبيقات الويب باستخدام قائمة بأسماء شائعة. يمكن أن يكشف ذلك صفحة إدارة افتراضية تُركت على الخادم، وقد تمثل مسارًا للاستغلال. الدرس الدفاعي هو إزالة الصفحات الافتراضية غير اللازمة، وعدم الاعتماد على إخفاء المسار وحده لحماية لوحة الإدارة. "><h2><span class="number">الصفحة 53</span> — تخمين مسارات الويب</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الاستطلاع التفصيلي لخادم الويب</p><div class="line-gap"></div><p dir="auto">• تنفيذ هجمات القوة الغاشمة على مسارات المجلدات والملفات في تطبيقات الويب، باستخدام قائمة بالملفات والمجلدات المعروفة التي تستخدمها تطبيقات الويب الشائعة.</p><p dir="auto">• مفيد في تحديد أمور مثل صفحة المدير الافتراضية التي تُترك عادةً على خوادم الويب، وقد تكون مسارات محتملة للاستغلال.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  53</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Web Server Enumeration
+• Brute forcing the directory and file paths of web applications,
+  armed with a list of known files and directories used by common
+  web applications.
+• Handy for identifying things like the default manager page that are
+  commonly left on web servers and can be potential paths for
+  exploitation.
+
+
+
+
+                             Chapter 04: Enumeration                53</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>الدرس الدفاعي هو إزالة الصفحات الافتراضية غير اللازمة، وعدم الاعتماد على إخفاء المسار وحده لحماية لوحة الإدارة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 53.</p></article>
+<article class="page" data-search="54 فحص مسارات الويب عبر nmap تذكر الشريحة استخدام nmap لاكتشاف مسارات http الشائعة. الصيغة: -sv يحاول معرفة إصدار الخدمة، وhttp-enum سكربت للبحث عن مسارات شائعة. استخدم الفحص على تطبيق تملكه أو ضمن تفويض اختبار. nmap -sv --script=http-enum &lt;target-ip&gt;"><h2><span class="number">الصفحة 54</span> — فحص مسارات الويب عبر Nmap</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">استطلاع خادم الويب التفصيلي</p><div class="line-gap"></div><p class="command-line" dir="ltr">• يمكن للمهاجمين إجراء الاستطلاع التفصيلي لخادم الويب باستخدام Nmap (أداة إنماب).</p><p class="command-line" dir="ltr">• الصيغة: nmap -sV --script=http-enum &lt;target-ip&gt;</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي 54</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Web Server Enumeration
+• Attackers can perform Web Server enumeration using Nmap.
+• Syntax: nmap -sV --script=http-enum &lt;target-ip&gt;
+
+
+
+
+                          Chapter 04: Enumeration            54</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>-sV يحاول معرفة إصدار الخدمة، وhttp-enum سكربت للبحث عن مسارات شائعة. استخدم الفحص على تطبيق تملكه أو ضمن تفويض اختبار.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 54.</p></article>
+<article class="page" data-search="55 فاصل: وسائل الحماية عنوان القسم: التدابير المضادة للاستطلاع التفصيلي (enumeration countermeasures). تنتقل الشرائح إلى إجراءات تقليل البيانات المكشوفة وحصر الوصول إلى الخدمات. "><h2><span class="number">الصفحة 55</span> — فاصل: وسائل الحماية</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تنتقل الشرائح إلى إجراءات تقليل البيانات المكشوفة وحصر الوصول إلى الخدمات.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 55.</p></article>
+<article class="page" data-search="56 حماية الاتصالات الداخلية توصي الشريحة بتأمين الاتصالات الداخلية بفرض ipsec لضمان المصادقة وتشفير حركة البيانات، وبضبط الجدران النارية لتقييد الوصول إلى الخدمات الداخلية من الشبكات غير الموثوقة. التشفير يحمي سرية البيانات وسلامتها أثناء النقل، وقواعد الجدار الناري تقلل الجهات القادرة على الاتصال بالخدمة. "><h2><span class="number">الصفحة 56</span> — حماية الاتصالات الداخلية</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p><div class="line-gap"></div><p dir="auto">• أمِّن جميع الاتصالات الداخلية للشبكة بفرض استخدام بروتوكول أمن الإنترنت (IPSec) لضمان المصادقة وتشفير حركة المرور.</p><p dir="auto">• اضبط جدران الحماية لتقييد الوصول إلى الخدمات الداخلية من الشبكات غير الموثوقة.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  56</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+• Secure all internal network communications by enforcing IPSec to
+  ensure authentication and traffic encryption.
+• Configure firewalls to restrict access to internal services from
+  untrusted networks.
+
+
+
+
+                           Chapter 04: Enumeration               56</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>التشفير يحمي سرية البيانات وسلامتها أثناء النقل، وقواعد الجدار الناري تقلل الجهات القادرة على الاتصال بالخدمة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 56.</p></article>
+<article class="page" data-search="57 حماية netbios عطّل netbios إذا لم تكن هناك حاجة إليه. إيقاف الخدمة غير المطلوبة يقلل سطح الهجوم وما يمكن كشفه من أسماء ومعلومات عبر الشبكة. "><h2><span class="number">الصفحة 57</span> — حماية NetBIOS</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p><p dir="auto">نظام الإدخال والإخراج الأساسي للشبكة (NetBIOS)</p><p dir="auto">• عطّل NetBIOS إذا لم يكن مطلوبًا.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي   57</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+NetBIOS
+• Disable NetBIOS if not required.
+
+
+
+
+                            Chapter 04: Enumeration   57</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>إيقاف الخدمة غير المطلوبة يقلل سطح الهجوم وما يمكن كشفه من أسماء ومعلومات عبر الشبكة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 57.</p></article>
+<article class="page" data-search="58 حماية smb عطّل الوصول المجهول، وفعّل تشفير smb (الإصدار 3.0 أو أحدث وفق الشريحة). راجع المشاركات وصلاحياتها دوريًا، واستخدم أحدث إصدار مدعوم وآمن من smb بحسب بيئة المؤسسة. "><h2><span class="number">الصفحة 58</span> — حماية SMB</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p><div class="line-gap"></div><p dir="auto">SMB (كتل رسائل الخادم)</p><p dir="auto">• عطّل الوصول المجهول.</p><p dir="auto">• فعّل تشفير SMB (الإصدار 3.0 أو أحدث).</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي   58</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+SMB
+• Disable anonymous access.
+• Enable SMB encryption (SMB 3.0 or higher)
+
+
+
+
+                           Chapter 04: Enumeration   58</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>راجع المشاركات وصلاحياتها دوريًا، واستخدم أحدث إصدار مدعوم وآمن من SMB بحسب بيئة المؤسسة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 58.</p></article>
+<article class="page" data-search="59 حماية snmp أزل وكيل snmp أو أوقف الخدمة إن لم تكن مطلوبة. إذا تعذر إيقافها، غيّر سلاسل المجتمع الافتراضية. حدّث إلى snmpv3 الذي يشفر كلمات المرور والرسائل. استخدم مصادقة قوية، وقيّد الإدارة إلى عناوين مسؤولي الشبكة. snmpv3 يوفر خصائص أمنية أقوى من الإعدادات القديمة. "><h2><span class="number">الصفحة 59</span> — حماية SNMP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p><p dir="auto">SNMP (بروتوكول إدارة الشبكة البسيط)</p><p dir="auto">• أزِل وكيل SNMP أو أوقِف خدمة SNMP.</p><p dir="auto">• إذا لم يكن إيقاف SNMP خيارًا متاحًا، فغيّر أسماء سلاسل المجتمع الافتراضية.</p><p dir="auto">• حدّث إلى SNMP3، الذي يشفّر كلمات المرور والرسائل.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي 59</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+SNMP
+• Remove the SNMP agent or turn off the SNMP service.
+• If turning off SNMP is not an option, then change the default
+  community string names.
+• Upgrade to SNMP3, which encrypts passwords and messages.
+
+
+
+
+                            Chapter 04: Enumeration               59</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>استخدم مصادقة قوية، وقيّد الإدارة إلى عناوين مسؤولي الشبكة. SNMPv3 يوفر خصائص أمنية أقوى من الإعدادات القديمة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 59.</p></article>
+<article class="page" data-search="60 حماية ldap عطّل وضع الربط المجهول، واستخدم ldap مع التشفير فقط. تشفير الاتصال يحمي البيانات أثناء النقل، وضبط صلاحيات القراءة يمنع كشف بيانات الدليل لمن لا يحتاج إليها. "><h2><span class="number">الصفحة 60</span> — حماية LDAP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p><p dir="auto">LDAP (بروتوكول الوصول إلى الدليل الخفيف)</p><p dir="auto">• عطّل وضع عمليات الربط المجهولة.</p><p dir="auto">• استخدم LDAP القائم على التشفير فقط.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي   60</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+LDAP
+• Disable anonymous binds mode.
+• Use only encryption-based LDAP.
+
+
+
+
+                           Chapter 04: Enumeration   60</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تشفير الاتصال يحمي البيانات أثناء النقل، وضبط صلاحيات القراءة يمنع كشف بيانات الدليل لمن لا يحتاج إليها.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 60.</p></article>
+<article class="page" data-search="61 حماية ntp عطّل ميزة عرض الأجهزة المتصلة. قلل استجابات ntp إلى الحد المطلوب للتشغيل، واقصر الاستعلامات الإدارية على مصادر موثوقة. "><h2><span class="number">الصفحة 61</span> — حماية NTP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p><div class="line-gap"></div><p dir="auto">بروتوكول وقت الشبكة (NTP)</p><p dir="auto">• عطّل ميزة عرض المضيفين المتصلين.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي   61</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+NTP
+• Disable the feature of listing connected hosts.
+
+
+
+
+                             Chapter 04: Enumeration   61</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>قلل استجابات NTP إلى الحد المطلوب للتشغيل، واقصر الاستعلامات الإدارية على مصادر موثوقة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 61.</p></article>
+<article class="page" data-search="62 حماية nfs طبّق صلاحيات وصول مناسبة، واجعل القراءة والكتابة مقصورتين على مستخدمين محددين. لا تمنح صلاحية كتابة عامة. تحقق أيضًا من نطاقات المضيفين المسموح لهم ومن صلاحيات الملفات داخل المشاركة. "><h2><span class="number">الصفحة 62</span> — حماية NFS</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة/وسائل الحماية للاستطلاع التفصيلي</p><p dir="auto">نظام ملفات الشبكة (NFS)</p><p dir="auto">• طبّق أذونات وصول مناسبة (يجب تقييد القراءة والكتابة بمستخدمين محددين).</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي         62</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+NFS
+• Implement proper access permissions (read/write must be
+  restricted to specific users).
+
+
+
+
+                          Chapter 04: Enumeration           62</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>لا تمنح صلاحية كتابة عامة. تحقق أيضًا من نطاقات المضيفين المسموح لهم ومن صلاحيات الملفات داخل المشاركة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 62.</p></article>
+<article class="page" data-search="63 حماية smtp اضبط خادم smtp لتعطيل vrfy وexpn أو فرض تحديد معدل الطلبات، وتعطيل الترحيل المفتوح. هذه الإجراءات تقلل تعداد الحسابات وإساءة استخدام الخادم لإرسال البريد. راقب محاولات الإرسال غير المعتادة. "><h2><span class="number">الصفحة 63</span> — حماية SMTP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p><div class="line-gap"></div><p dir="auto">SMTP (بروتوكول نقل البريد البسيط)</p><p dir="auto">• هيّئ خوادم SMTP لتقوم بما يلي:</p><p dir="auto">• تعطيل الأمرين VRFY وEXPN أو تطبيق تحديد معدل الطلبات.</p><p dir="auto">• تعطيل ميزة open relay (الترحيل المفتوح).</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي             63</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+SMTP
+• Configure SMTP servers to:
+   • Disable VRFY and EXPN commands or implement rate limiting.
+   • Disable the open relay feature.
+
+
+
+
+                          Chapter 04: Enumeration             63</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>هذه الإجراءات تقلل تعداد الحسابات وإساءة استخدام الخادم لإرسال البريد. راقب محاولات الإرسال غير المعتادة.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 63.</p></article>
+<article class="page" data-search="64 حماية dns استخدم خوادم dns داخلية معزولة، وقيّد نقل مناطق dns، واستخدم dnssec. dnssec يساعد على التحقق من أصالة بيانات dns وسلامتها، لكنه لا يشفر الاستعلامات. ينبغي قصر نقل المنطقة على الخوادم الثانوية المصرح بها. "><h2><span class="number">الصفحة 64</span> — حماية DNS</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p><p dir="auto">نظام أسماء النطاقات (DNS)</p><p dir="auto">• استخدم خوادم DNS معزولة للشبكة الداخلية.</p><p dir="auto">• قيّد عمليات نقل مناطق DNS.</p><p dir="auto">• استخدم DNSSEC.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي   64</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+DNS
+• Use isolated DNS servers for internal network.
+• Restrict DNS zone transfers.
+• Use DNSSEC.
+
+
+
+
+                            Chapter 04: Enumeration   64</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>DNSSEC يساعد على التحقق من أصالة بيانات DNS وسلامتها، لكنه لا يشفر الاستعلامات. ينبغي قصر نقل المنطقة على الخوادم الثانوية المصرح بها.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 64.</p></article>
+<article class="page" data-search="65 حماية ftp عطّل لافتات ftp أو عدّلها، وعطّل الوصول المجهول، واستخدم بدائل آمنة مثل ftps (ftp over tls/ssl). قيد الوصول إلى مجلدات محددة وامنع المستخدمين غير المصرح لهم من استعراض محتويات المجلدات. ftps يضيف tls إلى ftp. وفي البيئات الحديثة قد تستخدم المؤسسة sftp، وهو بروتوكول مختلف يعمل عبر ssh؛ لا تخلط بين ftps وsftp. "><h2><span class="number">الصفحة 65</span> — حماية FTP</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p><p dir="auto">FTP (بروتوكول نقل الملفات)</p><p dir="auto">• عطّل لافتات FTP أو عدّلها.</p><p dir="auto">• عطّل الوصول المجهول إلى FTP.</p><p dir="auto">• استخدم بدائل آمنة لـ FTP، مثل FTP عبر TLS/SSL (FTPS، بروتوكول نقل الملفات الآمن).</p><p dir="auto">• اضبط خادم FTP لتقييد الوصول إلى أدلة محددة ومنع المستخدمين غير المصرح لهم من استعراض محتويات الأدلة.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي                    65</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+FTP
+• Disable or Modify FTP Banners.
+• Disable Anonymous FTP Access.
+• Use secure FTP alternatives, like FTP over TLS/SSL (FTPS).
+• Configure the FTP server to restrict access to specific directories
+  and prevent unauthorized users from listing directory contents.
+
+
+
+
+                             Chapter 04: Enumeration                    65</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>FTPS يضيف TLS إلى FTP. وفي البيئات الحديثة قد تستخدم المؤسسة SFTP، وهو بروتوكول مختلف يعمل عبر SSH؛ لا تخلط بين FTPS وSFTP.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 65.</p></article>
+<article class="page" data-search="66 حماية خادم الويب عطّل استعراض المجلدات، أي عرض قائمة الملفات والمجلدات الفرعية عند طلب مجلد. غيّر أسماء الملفات والمجلدات الافتراضية أو أخفها. احمِ صفحات الدخول ولوحات الإدارة بضوابط وصول قوية. استخدم تحديد معدل الطلبات وcaptcha في صفحات الدخول. شفّر الملفات الحساسة واجعل الوصول إليها غير متاح لغير المصرح لهم. إخفاء أسماء المسارات ليس حاجزًا أمنيًا كافيًا. يجب أن تفرض المصادقة والصلاحيات حماية فعلية، وأن تُخزن الملفات الحساسة خارج المسارات العامة متى أمكن. "><h2><span class="number">الصفحة 66</span> — حماية خادم الويب</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">التدابير المضادة للاستطلاع التفصيلي</p><div class="line-gap"></div><p dir="auto">خادم الويب</p><p dir="auto">• تعطيل عرض محتويات المجلد (طلب مجلد وتلقّي قائمة بجميع الملفات والمجلدات الفرعية الموجودة داخله).</p><p dir="auto">• تمويه الملفات والمجلدات الافتراضية أو إعادة تسميتها.</p><p dir="auto">• التأكد من حماية صفحات تسجيل الدخول أو لوحات الإدارة بضوابط وصول قوية.</p><p dir="auto">• تطبيق تحديد معدّل الطلبات واستخدام CAPTCHA على صفحات تسجيل الدخول.</p><p dir="auto">• تشفير الملفات الحساسة على الخادم، والتأكد من تعذّر الوصول إليها أو قراءتها بسهولة من قِبل المستخدمين غير المصرح لهم.</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي  66</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Enumeration Countermeasures
+Web Server
+• Disable Directory Listing (requesting a directory and receive a list
+  of all files and subdirectories within that directory).
+• Obfuscate or Rename Default Files and Directories.
+• Ensure that login pages or admin panels are protected by strong
+  access controls.
+• Rate Limiting and CAPTCHA on Login Pages.
+• Encrypt sensitive files on the server, and ensure that they are not
+  easily accessible or readable by unauthorized users.
+
+                              Chapter 04: Enumeration                    66</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>إخفاء أسماء المسارات ليس حاجزًا أمنيًا كافيًا. يجب أن تفرض المصادقة والصلاحيات حماية فعلية، وأن تُخزن الملفات الحساسة خارج المسارات العامة متى أمكن.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 66.</p></article>
+<article class="page" data-search="67 ملخص الفصل الموضوعات الثلاثة: مفاهيم الاستطلاع التفصيلي، وتقنياته، والتدابير المضادة له. تلخص الشريحة بنية الفصل. الفكرة الجامعة هي أن الخدمات قد تكشف بيانات مفيدة إذا كان الوصول أو الإعداد أوسع مما يلزم. "><h2><span class="number">الصفحة 67</span> — ملخص الفصل</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الملخص</p><p dir="auto">• مفاهيم الاستطلاع التفصيلي</p><p dir="auto">• تقنيات الاستطلاع التفصيلي</p><p dir="auto">• التدابير المضادة للاستطلاع التفصيلي</p><div class="line-gap"></div><p dir="auto">الفصل 04: الاستطلاع التفصيلي   67</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Summary
+• Enumeration Concepts
+• Enumeration Techniques
+• Enumeration Countermeasures
+
+
+
+
+                        Chapter 04: Enumeration   67</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>تلخص الشريحة بنية الفصل. الفكرة الجامعة هي أن الخدمات قد تكشف بيانات مفيدة إذا كان الوصول أو الإعداد أوسع مما يلزم.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 67.</p></article>
+<article class="page" data-search="68 ختام الفصل تظهر صفحة ختامية بعنوان الفصل الرابع: الاستطلاع التفصيلي (chapter 04: enumeration). لا يوجد نص إضافي قابل للاستخراج. شريحة ختامية للفصل. "><h2><span class="number">الصفحة 68</span> — ختام الفصل</h2><section class="translation"><h3>الترجمة الكاملة مرتبة بحسب الشريحة</h3><div class="translation-lines"><p dir="auto">الفصل 04: الاستطلاع التفصيلي   68</p></div></section><details class="original-text"><summary>إظهار النص الإنجليزي الأصلي للصفحة</summary><pre dir="ltr">Chapter 04: Enumeration   68</pre></details><section class="explain"><h3>الشرح المبسط</h3><p>شريحة ختامية للفصل.</p></section><p class="footer-translation">تذييل الشريحة: الفصل الرابع: الاستطلاع التفصيلي — الصفحة 68.</p></article>
+</section>
+<section class="glossary"><h2>قاموس المصطلحات الأساسية</h2><table><thead><tr><th>المصطلح بالإنجليزية</th><th>المقابل العربي</th><th>المعنى المبسط</th></tr></thead><tbody>
+<tr><td><span class="english">Enumeration</span></td><td>الاستطلاع التفصيلي / حصر المعلومات</td><td>استخراج بيانات محددة من خدمة أو نظام بعد التواصل معه.</td></tr>
+<tr><td><span class="english">Footprinting &amp; Reconnaissance</span></td><td>بصمة الهدف والاستطلاع</td><td>مراحل جمع معلومات أولية عن الهدف قبل الفحص النشط.</td></tr>
+<tr><td><span class="english">Service / Port</span></td><td>خدمة / منفذ</td><td>الخدمة برنامج يستقبل الاتصالات، والمنفذ رقم منطقي يوجّه الاتصال إليها.</td></tr>
+<tr><td><span class="english">Anonymous access / bind</span></td><td>وصول / ربط مجهول</td><td>السماح بالاستعلام دون إثبات هوية مناسب.</td></tr>
+<tr><td><span class="english">Share / Shared folder</span></td><td>مشاركة / مجلد مشترك</td><td>مورد ملفات أو طابعة أتيح لأجهزة أخرى عبر الشبكة.</td></tr>
+<tr><td><span class="english">Community string</span></td><td>سلسلة المجتمع</td><td>قيمة تعريف/تحكم قديمة في SNMP تشبه كلمة المرور؛ لا ينبغي إبقاؤها افتراضية.</td></tr>
+<tr><td><span class="english">Zone transfer (AXFR)</span></td><td>نقل منطقة DNS</td><td>نسخ سجلات منطقة DNS بين خادم أساسي وآخر ثانوي.</td></tr>
+<tr><td><span class="english">Open relay</span></td><td>مرحل بريد مفتوح</td><td>خادم بريد يسمح لأطراف غير مخولة بإرسال رسائل عبره.</td></tr>
+<tr><td><span class="english">Banner</span></td><td>لافتة تعريف الخدمة</td><td>نص تعريفي قد يكشف نوع البرنامج وإصداره عند الاتصال.</td></tr>
+<tr><td><span class="english">Rate limiting</span></td><td>تحديد معدل الطلبات</td><td>تقليل عدد الطلبات المسموح بها خلال مدة زمنية.</td></tr>
+<tr><td><span class="english">IPSec / DNSSEC</span></td><td>أمن بروتوكول الإنترنت / امتدادات أمن DNS</td><td>تقنيات تضيف حماية للاتصالات أو موثوقية للتحقق من بيانات DNS.</td></tr>
+<tr><td><span class="english">TCP / UDP</span></td><td>بروتوكول التحكم بالنقل / بروتوكول بيانات المستخدم</td><td>طريقتان لنقل البيانات عبر الشبكة؛ تختلفان في آلية التسليم والاعتمادية.</td></tr>
+</tbody></table></section>
+<footer>أُعدّ هذا الملف اعتمادًا على محتوى Chapter04.pdf. أرقام الصفحات تطابق صفحات الملف الأصلي.</footer>
+</main>
+<script>document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();document.querySelectorAll('.page').forEach(x=>x.style.display=x.dataset.search.includes(q)?'':'none')});</script></body></html>
