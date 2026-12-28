@@ -1,0 +1,11 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static HTML: no framework, dependencies or build command.
+[build]
+  publish = "."
+
+# The repository has no index.html, so serve the page at the site root.
+[[redirects]]
+  from = "/"
+  to = "/Chapter04_Translation_Explanation_AR-3.html"
+  status = 200
